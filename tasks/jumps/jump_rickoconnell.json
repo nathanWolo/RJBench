@@ -1,0 +1,920 @@
+{
+ "map": "jump_rickoconnell",
+ "base": "tasks/jump_rickoconnell_full.json",
+ "description": "jump_rickoconnell: twelve rocket-jump levels (1 to 8 and 10 to 13; there is no level 9) joined by teleporters, with catapults, gravity-changing zones and teleporting planes.",
+ "notes": [
+  "The map's levels are numbered 1 to 8 and 10 to 13; there is no level 9.",
+  "Every level starts at the teleport destination that its fail volumes send the bot back to, and ends at the teleporter that carries the bot to the next level; the jump is complete on the first tick the bot's origin is within the box around that teleporter's destination. Level 13's exit teleporter leads to the end room.",
+  "The map has catapults that launch the bot, zones that change or invert gravity, and teleporting planes inside some levels that carry the bot to another part of the same level. The toolkit's map_entities lists every catapult with its speed and the origin of its launch target, every gravity zone with its gravity, and every teleporter with its destination.",
+  "Teleporters keep the bot's velocity unless a zero-speed catapult shares their volume, which is the case for nearly every fail volume on this map. The level-1 fail plane north of the spawn (x -10200 to -8960, y -1792 to -1744, z 5704 to 5768) has none, so a bot that enters it keeps its momentum when it arrives at the level-1 start."
+ ],
+ "jumps": [
+  {
+   "name": "level1",
+   "description": "Level 1: from the level's start beside the spawn, rocket jumps carry the bot south and about 2,200 units up to the exit teleporter at the far end; there are no catapults, and the drop below teleports the bot to the start.",
+   "start_pos": [
+    -9577.39,
+    -4932.25,
+    9065.0
+   ],
+   "start_ang": [
+    0.0,
+    90.0
+   ],
+   "end_mins": [
+    -2536.0,
+    10016.0,
+    5544.0
+   ],
+   "end_maxs": [
+    -2408.0,
+    10144.0,
+    5672.0
+   ],
+   "course": [
+    [
+     -9577.4,
+     -4932.2,
+     9065.0
+    ],
+    [
+     -9602.7,
+     -6830.6,
+     12090.4
+    ],
+    [
+     -9628.1,
+     -8729.0,
+     14042.0
+    ],
+    [
+     -9643.2,
+     -9863.1,
+     13847.4
+    ],
+    [
+     -9658.7,
+     -11021.9,
+     13255.1
+    ],
+    [
+     -9679.4,
+     -12575.1,
+     11837.6
+    ],
+    [
+     -9685.0,
+     -12704.0,
+     11332.7
+    ]
+   ]
+  },
+  {
+   "name": "level2",
+   "description": "Level 2: a corridor of catapults heading west, with fail teleports in the floor between them, then a climb at the west end to the exit teleporter high above. The first catapult is directly above the start (z 5672 to 5680); jumping in place launches the bot west toward the next catapult of the chain.",
+   "start_pos": [
+    -2472.0,
+    10080.0,
+    5569.0
+   ],
+   "start_ang": [
+    0.0,
+    180.0
+   ],
+   "end_mins": [
+    -10600.0,
+    -528.0,
+    11994.0
+   ],
+   "end_maxs": [
+    -10472.0,
+    -400.0,
+    12122.0
+   ],
+   "course": [
+    [
+     -2472.0,
+     10080.0,
+     5569.0
+    ],
+    [
+     -12040.0,
+     10080.0,
+     5616.0
+    ],
+    [
+     -12036.0,
+     10080.0,
+     13272.0
+    ]
+   ]
+  },
+  {
+   "name": "level3",
+   "description": "Level 3: a descent of about 7,400 units from the high start platform through a tall room, past several fail planes that reset the bot to the start, to the exit teleporter near the bottom at the far east end.",
+   "start_pos": [
+    -10536.0,
+    -464.0,
+    12025.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -10517.2,
+    3370.41,
+    7937.0
+   ],
+   "end_maxs": [
+    -10389.2,
+    3498.41,
+    8065.0
+   ],
+   "course": [
+    [
+     -10536.0,
+     -464.0,
+     12025.0
+    ],
+    [
+     -6148.0,
+     -472.0,
+     4628.0
+    ]
+   ]
+  },
+  {
+   "name": "level4",
+   "description": "Level 4: across a room with a fail floor to a teleporter partway through, which carries the bot to the second half and onto a catapult that launches it about 6,400 units north; from there it rocket-jumps back south-west to the exit teleporter, about 1,800 units north of the start.",
+   "start_pos": [
+    -10453.2,
+    3434.41,
+    7961.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    -5552.0,
+    12696.0,
+    9051.0
+   ],
+   "end_maxs": [
+    -5424.0,
+    12824.0,
+    9179.0
+   ],
+   "course": [
+    [
+     -10453.2,
+     3434.4,
+     7961.0
+    ],
+    [
+     -10648.0,
+     3229.3,
+     7960.0
+    ],
+    [
+     -10643.5,
+     3116.3,
+     8438.8
+    ],
+    [
+     -10647.8,
+     2673.0,
+     8757.9
+    ],
+    [
+     -9801.7,
+     2184.0,
+     9105.7
+    ],
+    [
+     -8372.8,
+     2448.3,
+     9126.8
+    ],
+    [
+     -6128.0,
+     2448.0,
+     8472.0
+    ],
+    [
+     -6221.9,
+     3832.0,
+     8834.0
+    ],
+    [
+     -6966.5,
+     6040.3,
+     9052.9
+    ],
+    [
+     -7189.0,
+     8840.0,
+     8705.2
+    ],
+    [
+     -7392.6,
+     8128.3,
+     10730.3
+    ],
+    [
+     -8148.7,
+     7918.4,
+     11738.8
+    ],
+    [
+     -8657.6,
+     7810.3,
+     11854.7
+    ],
+    [
+     -8996.6,
+     7615.1,
+     11666.2
+    ],
+    [
+     -9381.3,
+     6667.8,
+     10252.2
+    ],
+    [
+     -9849.3,
+     5844.6,
+     7844.1
+    ],
+    [
+     -9947.2,
+     5352.0,
+     7876.0
+    ],
+    [
+     -10003.6,
+     5248.2,
+     8114.1
+    ]
+   ]
+  },
+  {
+   "name": "level5",
+   "description": "Level 5: a long rocket-jump crossing heading west, about 6,200 units, to the exit teleporter on a platform at the west end. The floor (z 8648) resets the bot to the start, and so does a layer of fail volumes from z 10232 to 10552 over most of the crossing.",
+   "start_pos": [
+    -5488.0,
+    12760.0,
+    9081.0
+   ],
+   "start_ang": [
+    0.0,
+    180.0
+   ],
+   "end_mins": [
+    -1040.0,
+    14512.5,
+    11354.0
+   ],
+   "end_maxs": [
+    -912.0,
+    14640.5,
+    11482.0
+   ],
+   "course": [
+    [
+     -5488.0,
+     12760.0,
+     9081.0
+    ],
+    [
+     -11692.0,
+     13072.0,
+     10636.0
+    ]
+   ]
+  },
+  {
+   "name": "level6",
+   "description": "Level 6: a tall shaft with gravity-changing zones. Falling through an inverted-gravity zone in the north part of the shaft (z -6800) slows the bot and carries it back up before it reaches the shaft floor, which resets it to the start; a zone on the shaft's south side restores normal gravity, and the bot crosses south through a long corridor to the exit teleporter. A pad directly below the start at z -11072 (x -1056 to -472, y 14400 to 14784) restores normal gravity, so the bot must fall and rise north of y 14872.",
+   "start_pos": [
+    -976.0,
+    14576.5,
+    11385.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    11823.7,
+    -447.56,
+    5692.0
+   ],
+   "end_maxs": [
+    11951.7,
+    -319.56,
+    5820.0
+   ],
+   "course": [
+    [
+     -976.0,
+     14576.5,
+     11385.0
+    ],
+    [
+     -800.0,
+     15000.0,
+     -14400.0
+    ],
+    [
+     -768.0,
+     7736.0,
+     -5604.0
+    ]
+   ]
+  },
+  {
+   "name": "level7",
+   "description": "Level 7: a long rocket-jump climb heading south, about 7,300 units up from the start, over fail planes that reset the bot to the start, to the exit teleporter high above the far end.",
+   "start_pos": [
+    11887.7,
+    -383.56,
+    5721.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    5252.19,
+    2249.87,
+    -14423.0
+   ],
+   "end_maxs": [
+    5380.19,
+    2377.87,
+    -14295.0
+   ],
+   "course": [
+    [
+     11887.7,
+     -383.6,
+     5721.0
+    ],
+    [
+     12301.0,
+     -372.1,
+     8068.9
+    ],
+    [
+     12360.0,
+     -811.6,
+     8879.1
+    ],
+    [
+     12360.0,
+     -1462.7,
+     7803.3
+    ],
+    [
+     12360.0,
+     -2116.6,
+     4745.3
+    ],
+    [
+     12360.0,
+     -2382.7,
+     4440.0
+    ],
+    [
+     12360.0,
+     -3166.6,
+     4516.6
+    ],
+    [
+     12360.0,
+     -3999.9,
+     4964.3
+    ],
+    [
+     12359.9,
+     -5797.8,
+     6341.2
+    ],
+    [
+     12358.9,
+     -7590.5,
+     8859.4
+    ],
+    [
+     12269.0,
+     -9195.7,
+     10318.3
+    ],
+    [
+     12095.9,
+     -10989.1,
+     10625.0
+    ],
+    [
+     11903.3,
+     -12784.0,
+     10688.0
+    ],
+    [
+     11795.2,
+     -12529.8,
+     13208.8
+    ],
+    [
+     11786.1,
+     -12355.2,
+     13055.0
+    ]
+   ]
+  },
+  {
+   "name": "level8",
+   "description": "Level 8: the start is at the south end of a strip of floor at the bottom of a tall shaft; the floor on either side of the strip resets the bot to the start. The catapult at the north end of the strip (5256, 3096) throws the bot up the shaft to about z -10688, and the bot climbs from there to the exit teleporter at about z -4200. A catapult just south of the start (5384, 1616) throws the bot to the north end of the strip.",
+   "start_pos": [
+    5384.0,
+    1680.0,
+    -14391.0
+   ],
+   "start_ang": [
+    0.0,
+    95.0
+   ],
+   "end_mins": [
+    2392.0,
+    -2376.0,
+    9553.0
+   ],
+   "end_maxs": [
+    2520.0,
+    -2248.0,
+    9681.0
+   ],
+   "course": [
+    [
+     5384.0,
+     1680.0,
+     -14391.0
+    ],
+    [
+     5384.0,
+     3104.0,
+     -14358.0
+    ],
+    [
+     5248.0,
+     1600.0,
+     -10688.0
+    ],
+    [
+     5248.0,
+     1696.0,
+     -4200.0
+    ]
+   ]
+  },
+  {
+   "name": "level10",
+   "description": "Level 10: a teleporter about 100 units west of the start, just above head height (x 2296 to 2360, z 9680), leads to the far end of the main level; from there the bot climbs, crosses north and back, and a catapult near the end launches it towards the exit teleporter.",
+   "start_pos": [
+    2456.0,
+    -2312.0,
+    9585.0
+   ],
+   "start_ang": [
+    0.0,
+    90.0
+   ],
+   "end_mins": [
+    -8008.0,
+    -11568.0,
+    -1151.0
+   ],
+   "end_maxs": [
+    -7880.0,
+    -11440.0,
+    -1023.0
+   ],
+   "course": [
+    [
+     2456.0,
+     -2312.0,
+     9585.0
+    ],
+    [
+     2328.0,
+     -2288.0,
+     9684.0
+    ],
+    [
+     -3040.0,
+     -2592.0,
+     9521.0
+    ],
+    [
+     504.0,
+     7216.0,
+     11636.0
+    ],
+    [
+     178.1,
+     -2591.83,
+     11633.0
+    ],
+    [
+     -3044.0,
+     -2612.0,
+     11668.0
+    ]
+   ],
+   "course_alternatives": [
+    {
+     "course": [
+      [
+       2456.0,
+       -2312.0,
+       9585.0
+      ],
+      [
+       2257.1,
+       -2093.9,
+       9600.0
+      ],
+      [
+       2240.1,
+       212.2,
+       10863.1
+      ],
+      [
+       2223.6,
+       2453.5,
+       11237.8
+      ],
+      [
+       2207.3,
+       4662.2,
+       10768.6
+      ],
+      [
+       2189.1,
+       7191.5,
+       9328.0
+      ],
+      [
+       1640.3,
+       7256.0,
+       11515.8
+      ],
+      [
+       1076.7,
+       7255.9,
+       12320.1
+      ],
+      [
+       313.1,
+       4944.3,
+       12748.8
+      ],
+      [
+       -860.1,
+       2048.3,
+       13153.7
+      ],
+      [
+       -1697.3,
+       21.5,
+       12700.6
+      ],
+      [
+       -2543.2,
+       -2052.2,
+       11632.0
+      ],
+      [
+       -2793.7,
+       -2275.0,
+       11802.1
+      ],
+      [
+       -3056.0,
+       -2558.8,
+       11632.0
+      ]
+     ],
+     "reach": 400
+    }
+   ]
+  },
+  {
+   "name": "level11",
+   "description": "Level 11: crossing a teleporting plane (y -5132) sends the bot to the lower section (about z -10370). From there it climbs about 4,500 units to catapults at the south end of a low inverted-gravity tube (x -8008 to -7880, z -5832 to -5720), which carries it north about 16,000 units. Normal gravity applies above z -5616, and from the tube's north end the bot climbs about 7,800 units to the exit teleporter at z 2000. A rocket that enters the central tube (x -8008 to -7880, y -5048 to 6280, z -5832 to -5608) carries a 96-unit teleporter back to the level start for about 0.2 seconds; it can reset a bot that is slow or stationary next to its own rocket.",
+   "start_pos": [
+    -7944.0,
+    -11504.0,
+    -1119.0
+   ],
+   "start_ang": [
+    0.0,
+    90.0
+   ],
+   "end_mins": [
+    -4752.0,
+    -7208.0,
+    3600.0
+   ],
+   "end_maxs": [
+    -4624.0,
+    -7080.0,
+    3728.0
+   ],
+   "course": [
+    [
+     -7944.0,
+     -11504.0,
+     -1119.0
+    ],
+    [
+     -7944.0,
+     -11250.0,
+     -1121.0
+    ],
+    [
+     -7944.0,
+     -11152.8,
+     -1183.7
+    ],
+    [
+     -7944.0,
+     -8285.4,
+     -5593.1
+    ],
+    [
+     -7944.0,
+     -5175.9,
+     -5677.9
+    ],
+    [
+     -7944.0,
+     -8000.0,
+     -10369.0
+    ],
+    [
+     -7984.0,
+     -8040.0,
+     -8057.1
+    ],
+    [
+     -7944.0,
+     -8296.0,
+     -10347.0
+    ],
+    [
+     -7944.0,
+     -8254.6,
+     -5824.1
+    ],
+    [
+     -7938.1,
+     5656.0,
+     -5834.3
+    ],
+    [
+     -7546.8,
+     7664.0,
+     -5871.1
+    ],
+    [
+     -7224.0,
+     7660.6,
+     -5613.9
+    ],
+    [
+     -7106.5,
+     7409.0,
+     -4307.4
+    ],
+    [
+     -7787.2,
+     7491.0,
+     -240.1
+    ],
+    [
+     -7933.2,
+     7502.0,
+     1916.1
+    ],
+    [
+     -7938.8,
+     7618.3,
+     2033.3
+    ]
+   ]
+  },
+  {
+   "name": "level12",
+   "description": "Level 12: from the start the bot drops west down a shaft (the space east of x -5240 below the start resets it to the start) to a catapult at about z -6200, which launches it about 5,900 units straight up. A teleporting plane at z -190 (x -5520 to -4640) sends it to the west end of a long lower section, which it crosses east about 20,000 units, above a fail volume, to the exit teleporter at the far east end.",
+   "start_pos": [
+    -4688.0,
+    -7144.0,
+    3625.0
+   ],
+   "start_ang": [
+    0.0,
+    180.0
+   ],
+   "end_mins": [
+    7816.0,
+    -2096.0,
+    -4063.0
+   ],
+   "end_maxs": [
+    7944.0,
+    -1968.0,
+    -3935.0
+   ],
+   "course": [
+    [
+     -4688.0,
+     -7144.0,
+     3625.0
+    ],
+    [
+     -5080.0,
+     -7144.0,
+     -188.0
+    ],
+    [
+     -5632.0,
+     -7144.0,
+     -7661.0
+    ],
+    [
+     -5584.0,
+     -7144.0,
+     -296.0
+    ],
+    [
+     14448.0,
+     -7144.0,
+     -6184.0
+    ]
+   ]
+  },
+  {
+   "name": "level13",
+   "description": "Level 13: along a long hall north over a fail floor to a catapult near the north end, which throws the bot to the hall's far end; then back south along the upper hall and down into the walled pocket beside the start, whose floor teleporter leads to the end room.",
+   "start_pos": [
+    7880.0,
+    -2032.0,
+    -4031.0
+   ],
+   "start_ang": [
+    0.0,
+    90.0
+   ],
+   "end_mins": [
+    7009.79,
+    10135.6,
+    9577.0
+   ],
+   "end_maxs": [
+    7137.79,
+    10263.6,
+    9705.0
+   ],
+   "course": [
+    [
+     7880.0,
+     -2032.0,
+     -4031.0
+    ],
+    [
+     7911.9,
+     -963.4,
+     -3251.2
+    ],
+    [
+     8054.5,
+     116.4,
+     -3310.7
+    ],
+    [
+     8248.6,
+     1216.0,
+     -4178.2
+    ],
+    [
+     8464.5,
+     2446.1,
+     -5976.0
+    ],
+    [
+     8491.4,
+     3763.8,
+     -3266.9
+    ],
+    [
+     7939.3,
+     4592.0,
+     -1113.6
+    ],
+    [
+     7474.8,
+     5314.8,
+     -35.1
+    ],
+    [
+     7546.8,
+     6199.2,
+     -477.4
+    ],
+    [
+     7656.0,
+     7125.8,
+     -1658.2
+    ],
+    [
+     7900.8,
+     9040.4,
+     -6184.5
+    ],
+    [
+     7889.2,
+     12464.0,
+     -5163.3
+    ],
+    [
+     7865.2,
+     12327.8,
+     281.3
+    ],
+    [
+     7748.7,
+     11473.9,
+     1618.8
+    ],
+    [
+     7657.3,
+     10568.8,
+     2174.6
+    ],
+    [
+     7534.6,
+     9439.6,
+     1767.5
+    ],
+    [
+     7393.0,
+     8268.3,
+     192.0
+    ],
+    [
+     7489.9,
+     6401.0,
+     1487.1
+    ],
+    [
+     7587.6,
+     4642.6,
+     1550.1
+    ],
+    [
+     7692.4,
+     2611.9,
+     192.0
+    ],
+    [
+     7830.9,
+     1518.2,
+     239.5
+    ],
+    [
+     7969.5,
+     424.5,
+     13.2
+    ],
+    [
+     8243.1,
+     -1734.9,
+     -1237.6
+    ],
+    [
+     8285.7,
+     -2048.0,
+     -1528.6
+    ],
+    [
+     8576.5,
+     -2048.0,
+     -3973.8
+    ]
+   ]
+  }
+ ]
+}

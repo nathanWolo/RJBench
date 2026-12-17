@@ -1,0 +1,929 @@
+{
+ "map": "jump_beef",
+ "base": "tasks/jump_beef_full.json",
+ "description": "jump_beef: a soldier rocket-jump training map with 20 numbered jumps in three courses (beginner 1-8, intermediate 9-14, advanced 15-20), each reached from the spawn room. This file scores them as 16 jumps: jumps 1 and 2, jumps 6 to 8, and jumps 9 and 10 are each one jump.",
+ "notes": [
+  "Each jump's number is painted on the wall near it, and a hint for it appears when you reach its start.",
+  "Falling into a pit, or touching one of the walls marked as teleporting, sends the bot to a respawn point (an info_teleport_destination) on a start platform, usually that jump's own; each jump's description says where its pits and teleporting walls send the bot. Each start here is the respawn point at the start of its first numbered jump, except j03 and j05, which have none and start on their platform.",
+  "j01_02, j06_08 and j09_10 each join consecutive numbered jumps into one: the run starts at the first jump's start, does every jump in order, and is complete on entering the last jump's end zone. A pit in a later jump teleports the bot back to a respawn point at the start of that jump (in jump 7, of jump 6), and the run carries on from there with the clock running.",
+  "func_regenerate volumes along the courses refill health and rockets.",
+  "Jump 5: the pool is water; the bot can float on the surface by holding jump and crouch. map_entities lists it as a water volume from (-5216, 2304, -2416) to (-4448, 3792, -2160), and the renders draw it in translucent blue.",
+  "Jump 11: the top of the small platform in the middle of the pit teleports back to the start, so rocket off it before landing on it.",
+  "Jump 13: a moving platform (func_movelinear plat1, near x=11545, z=-3308) slides 650 units along +y and back at 75 units per second; it is reset to its first position (y=328) at the start of the settle, so when the first input is applied it is about 74 units along +y (origin y about 402) and still moving +y.",
+  "Jump 17: the hatch in the floor at about (9028, -1856, -6856) is a door opened by damaging the button on the wall above it at about (8928, -1856, -6504); a second button high above it at about (8968, -1856, -4880) also opens it. Shooting either button opens the hatch (it slides along +x) and disables the teleporter lying on it for only 3 seconds. After that, entering the opening teleports back to the jump17 respawn point even though the hatch stays open about 1.4 seconds longer. The floor around the hatch (x 8936 to 9384, y -2024 to -1688) is a teleporter too, so drop into the opening (origin within about x 8960 to 9088, y -1928 to -1784) within 3 seconds of the shot. map_entities lists these teleporters; the one on the hatch is named door2tele."
+ ],
+ "jumps": [
+  {
+   "name": "j01_02",
+   "description": "Jumps 1 and 2. Jump 1: from the jump0.5 respawn point, walk to the wall and rocket jump straight up onto the jump 1 platform, about 300 units higher; a climb that falls short lands back on the floor below it. Jump 2: from the jump1 respawn point at the far end of that platform, rocket jump backwards or sideways across the 600-unit gap onto the next platform. The pit of jump 2 teleports back to the jump1 respawn point at the start of jump 2, and the run carries on from there with the clock running.",
+   "start_pos": [
+    2960,
+    2985.41,
+    -3135
+   ],
+   "start_ang": [
+    0,
+    180
+   ],
+   "end_mins": [
+    -616,
+    2304,
+    -2840
+   ],
+   "end_maxs": [
+    752,
+    3792,
+    -2560
+   ],
+   "course": [
+    [
+     2960,
+     2985.41,
+     -3135
+    ],
+    [
+     2250,
+     2700,
+     -3136
+    ],
+    [
+     2250,
+     2700,
+     -2780
+    ],
+    [
+     1760,
+     2700,
+     -2832
+    ],
+    [
+     1584,
+     3024,
+     -2831
+    ],
+    [
+     1360,
+     2340,
+     -2700
+    ],
+    [
+     752,
+     2340,
+     -2700
+    ],
+    [
+     400,
+     2340,
+     -2832
+    ]
+   ]
+  },
+  {
+   "name": "j03",
+   "description": "Approach the wall at the end of the platform, rocket jump up it and fire another rocket to get over the ledge, about 700 units higher.",
+   "start_pos": [
+    300,
+    2340,
+    -2831
+   ],
+   "start_ang": [
+    0,
+    180
+   ],
+   "end_mins": [
+    -1688,
+    2304,
+    -2136
+   ],
+   "end_maxs": [
+    -616,
+    3792,
+    -1900
+   ],
+   "course": [
+    [
+     300,
+     2340,
+     -2831
+    ],
+    [
+     -560,
+     2340,
+     -2832
+    ],
+    [
+     -560,
+     2340,
+     -2100
+    ],
+    [
+     -900,
+     2340,
+     -2128
+    ]
+   ]
+  },
+  {
+   "name": "j04",
+   "description": "Jump forwards along the left-hand wall and fire a rocket behind you to be carried across the 1,350-unit pit (it teleports back to the jump2b respawn point near this wall, or jump2 on the far side) to the far platform.",
+   "start_pos": [
+    -1072,
+    2520,
+    -2127
+   ],
+   "start_ang": [
+    0,
+    183.5
+   ],
+   "end_mins": [
+    -4392,
+    2304,
+    -2136
+   ],
+   "end_maxs": [
+    -3032,
+    3792,
+    -1880
+   ],
+   "course": [
+    [
+     -1072,
+     2520,
+     -2127
+    ],
+    [
+     -1688,
+     2340,
+     -1900
+    ],
+    [
+     -3032,
+     2340,
+     -1950
+    ],
+    [
+     -3400,
+     2340,
+     -2128
+    ]
+   ]
+  },
+  {
+   "name": "j05",
+   "description": "Get across the pool past the platform to the ledge on the far side: drop into the pool, float on the surface holding jump and crouch and rocket jump up out of the water onto the ledge, or rocket jump from the platform clear over the pool without touching the water.",
+   "start_pos": [
+    -4000,
+    2354,
+    -2127
+   ],
+   "start_ang": [
+    0,
+    180
+   ],
+   "end_mins": [
+    -5984,
+    2304,
+    -2080
+   ],
+   "end_maxs": [
+    -5192,
+    2992,
+    -1880
+   ],
+   "course": [
+    [
+     -4000,
+     2354,
+     -2127
+    ],
+    [
+     -4400,
+     2370,
+     -2120
+    ],
+    [
+     -4860,
+     2420,
+     -2200
+    ],
+    [
+     -5120,
+     2520,
+     -2158
+    ],
+    [
+     -5140,
+     2580,
+     -1990
+    ],
+    [
+     -5400,
+     2580,
+     -2040
+    ]
+   ]
+  },
+  {
+   "name": "j06_08",
+   "description": "Jumps 6, 7 and 8, the end of the beginner course. Jump 6: from the jump4 respawn point, jump outwards off the ledge over the pit, then strafe left and turn around the end of the dividing wall to land on the ledge on its other side. Jump 7: from that ledge, rocket jump up the wall at its east end, then go backwards onto the platform above, about 940 units higher. Jump 8: like jump 6, jump outwards off the upper platform and turn the corner to the right, to the frog that ends the beginner course. The lower pit, which lies beside the ledges of both jump 6 and jump 7, teleports back to the jump4 respawn point at the start of jump 6. Jump 7 has no teleport of its own: a climb that falls short drops back onto its ledge, and so does a drop off the east edge of the upper platform. The upper pit of jump 8 teleports back to the jump6 respawn point at the start of jump 8. The run carries on from wherever it is sent with the clock running.",
+   "start_pos": [
+    -5744,
+    2608,
+    -2071
+   ],
+   "start_ang": [
+    0,
+    185
+   ],
+   "end_mins": [
+    -5880,
+    2656,
+    -1136
+   ],
+   "end_maxs": [
+    -5584,
+    2992,
+    -948
+   ],
+   "course": [
+    [
+     -5744,
+     2608,
+     -2071
+    ],
+    [
+     -6200,
+     2400,
+     -1900
+    ],
+    [
+     -6200,
+     2000,
+     -1900
+    ],
+    [
+     -5600,
+     1900,
+     -2072
+    ],
+    [
+     -5432,
+     1840,
+     -2071
+    ],
+    [
+     -5350,
+     1900,
+     -1700
+    ],
+    [
+     -5500,
+     2000,
+     -1100
+    ],
+    [
+     -5750,
+     1900,
+     -1136
+    ],
+    [
+     -5736,
+     2000,
+     -1135
+    ],
+    [
+     -6150,
+     2100,
+     -950
+    ],
+    [
+     -6150,
+     2600,
+     -950
+    ],
+    [
+     -5684,
+     2856,
+     -1090
+    ]
+   ]
+  },
+  {
+   "name": "j09_10",
+   "description": "Jumps 9 and 10, the whole first intermediate course. Jump 9: from the jump7tele respawn point, hug the wall, jump outwards and fire a rocket behind you to cross the 600-unit pit to the next platform; the pit teleports back to the jump7tele respawn point at the start of jump 9. Jump 10: from the jump8tele respawn point on that platform, the landing is up and to the right: rocket jump upwards, strafe right until facing the wall and climb it to the teleporter 850 units up that ends the course and carries on to jump 11. The floor of the shaft below jump 10 teleports back to the jump8tele respawn point at the start of jump 10. The run carries on from there with the clock running.",
+   "start_pos": [
+    2824,
+    56,
+    -3119
+   ],
+   "start_ang": [
+    0,
+    182
+   ],
+   "end_mins": [
+    1552,
+    440,
+    -2280
+   ],
+   "end_maxs": [
+    1832,
+    832,
+    -2076
+   ],
+   "course": [
+    [
+     2824,
+     56,
+     -3119
+    ],
+    [
+     2585,
+     300,
+     -3050
+    ],
+    [
+     1923,
+     300,
+     -3050
+    ],
+    [
+     1600,
+     200,
+     -3120
+    ],
+    [
+     1480,
+     184,
+     -3119
+    ],
+    [
+     1500,
+     380,
+     -2700
+    ],
+    [
+     1700,
+     520,
+     -2300
+    ],
+    [
+     1740,
+     648,
+     -2225
+    ]
+   ]
+  },
+  {
+   "name": "j11",
+   "description": "Jump out to the small platform in the middle of the pit and fire a rocket at your feet before touching it (its top teleports back to the jump9 respawn point), then fly on to the platform beyond, 1,250 units lower.",
+   "start_pos": [
+    4072,
+    584,
+    -2375
+   ],
+   "start_ang": [
+    0,
+    0
+   ],
+   "end_mins": [
+    6744,
+    40,
+    -3630
+   ],
+   "end_maxs": [
+    8200,
+    1232,
+    -3400
+   ],
+   "course": [
+    [
+     4072,
+     584,
+     -2375
+    ],
+    [
+     5138,
+     640,
+     -2150
+    ],
+    [
+     6744,
+     640,
+     -3450
+    ],
+    [
+     7300,
+     640,
+     -3624
+    ]
+   ]
+  },
+  {
+   "name": "j12",
+   "description": "Cross the 1,270-unit pit using the side wall without touching it (the walls and the pit teleport back to the jump10 respawn point) to the long platform beyond.",
+   "start_pos": [
+    7872,
+    368,
+    -3623
+   ],
+   "start_ang": [
+    0,
+    0
+   ],
+   "end_mins": [
+    9472,
+    48,
+    -3630
+   ],
+   "end_maxs": [
+    11200,
+    1224,
+    -3300
+   ],
+   "course": [
+    [
+     7872,
+     368,
+     -3623
+    ],
+    [
+     8200,
+     150,
+     -3450
+    ],
+    [
+     9472,
+     300,
+     -3450
+    ],
+    [
+     10000,
+     600,
+     -3624
+    ]
+   ]
+  },
+  {
+   "name": "j13",
+   "description": "Climb about 1,120 units to the high platform at the end of the room, riding the moving platform or rocket jumping up without it, and without touching the room's walls (they teleport back to the jump12 respawn point).",
+   "start_pos": [
+    11032,
+    632,
+    -3623
+   ],
+   "start_ang": [
+    0,
+    0
+   ],
+   "end_mins": [
+    12064,
+    112,
+    -2510
+   ],
+   "end_maxs": [
+    12432,
+    1144,
+    -2250
+   ],
+   "course": [
+    [
+     11032,
+     632,
+     -3623
+    ],
+    [
+     11545,
+     650,
+     -3300
+    ],
+    [
+     12000,
+     650,
+     -2450
+    ],
+    [
+     12250,
+     650,
+     -2504
+    ]
+   ]
+  },
+  {
+   "name": "j14",
+   "description": "Jump off the platform and hug the glass wall down the shaft, firing a rocket as the wall ends; on the ground, rocket jump forwards with two rockets up to the frog that ends the second intermediate course. The side walls of the room at the bottom of the shaft, and two small patches of floor against those walls at the foot of the shaft, teleport back to the jump13 respawn point at the start.",
+   "start_pos": [
+    12296,
+    569.144,
+    -2503
+   ],
+   "start_ang": [
+    0,
+    0
+   ],
+   "end_mins": [
+    13584,
+    440,
+    -4760
+   ],
+   "end_maxs": [
+    13896,
+    776,
+    -4544
+   ],
+   "course": [
+    [
+     12296,
+     569.144,
+     -2503
+    ],
+    [
+     12550,
+     900,
+     -3500
+    ],
+    [
+     12567,
+     955,
+     -5560
+    ],
+    [
+     13100,
+     700,
+     -4800
+    ],
+    [
+     13740,
+     608,
+     -4696
+    ]
+   ]
+  },
+  {
+   "name": "j15",
+   "description": "Follow the right-hand wall along the 2,000-unit pit (it teleports back to the jump15 respawn point), shooting behind you and at your feet, to the platform on the left at the far end. Approach the north end at or above the landing height (z -5952), then go west around the divider that ends at y -3712.",
+   "start_pos": [
+    12896,
+    -5806.55,
+    -6447
+   ],
+   "start_ang": [
+    0,
+    90.5
+   ],
+   "end_mins": [
+    12100,
+    -3680,
+    -5960
+   ],
+   "end_maxs": [
+    12604,
+    -3264,
+    -5800
+   ],
+   "course": [
+    [
+     12896,
+     -5806.55,
+     -6447
+    ],
+    [
+     12610,
+     -5300,
+     -6200
+    ],
+    [
+     12612,
+     -4100,
+     -6160
+    ],
+    [
+     12612,
+     -3860,
+     -5780
+    ],
+    [
+     12608,
+     -3530,
+     -5780
+    ],
+    [
+     12440,
+     -3530,
+     -5780
+    ]
+   ]
+  },
+  {
+   "name": "j16",
+   "description": "Jump up, strafe round to the right-hand wall and jump along it to the hole in the floor at the far end of the room (the floor teleports back to the jump16 respawn point), dropping through to the room below.",
+   "start_pos": [
+    12368,
+    -3472,
+    -5951
+   ],
+   "start_ang": [
+    0,
+    179
+   ],
+   "end_mins": [
+    9480,
+    -3560,
+    -6840
+   ],
+   "end_maxs": [
+    9968,
+    -2440,
+    -6600
+   ],
+   "course": [
+    [
+     12368,
+     -3472,
+     -5951
+    ],
+    [
+     11300,
+     -3000,
+     -5600
+    ],
+    [
+     10000,
+     -3400,
+     -5980
+    ],
+    [
+     9884,
+     -3480,
+     -6024
+    ],
+    [
+     9884,
+     -3200,
+     -6832
+    ]
+   ]
+  },
+  {
+   "name": "j17",
+   "description": "Follow the outside wall round the pit (it teleports back to the jump17 respawn point), shoot the button on the far wall to open the hatch in the floor, and drop through the opening to the corridor below.",
+   "start_pos": [
+    9688,
+    -2674.89,
+    -6831
+   ],
+   "start_ang": [
+    0,
+    88.5
+   ],
+   "end_mins": [
+    7990,
+    -2032,
+    -7810
+   ],
+   "end_maxs": [
+    9112,
+    -1728,
+    -7450
+   ],
+   "course": [
+    [
+     9688,
+     -2674.89,
+     -6831
+    ],
+    [
+     10850,
+     -2050,
+     -6600
+    ],
+    [
+     10400,
+     -1720,
+     -6450
+    ],
+    [
+     9000,
+     -1860,
+     -6550
+    ],
+    [
+     8970,
+     -1880,
+     -7600
+    ]
+   ]
+  },
+  {
+   "name": "j18",
+   "description": "Wall-jump along the 3,100-unit corridor, alternating between the two walls without touching its floor (it teleports back to the jump18 respawn point), into the room at its end.",
+   "start_pos": [
+    8336,
+    -1892.96,
+    -7807
+   ],
+   "start_ang": [
+    0,
+    180
+   ],
+   "end_mins": [
+    4272,
+    -2288,
+    -7808
+   ],
+   "end_maxs": [
+    4864,
+    -1408,
+    -6400
+   ],
+   "course": [
+    [
+     8336,
+     -1892.96,
+     -7807
+    ],
+    [
+     7000,
+     -1900,
+     -7100
+    ],
+    [
+     4864,
+     -1900,
+     -6500
+    ],
+    [
+     4616,
+     -1893,
+     -7808
+    ]
+   ]
+  },
+  {
+   "name": "j19",
+   "description": "Keep rocket jumping upwards, following the arrows, to the platform about 1,500 units up and its teleporter (the room's pits teleport back to the jump19 respawn point). The platform is the top of a pillar (z -6304) in a nook walled on the west, north and south, so land on it from the east.",
+   "start_pos": [
+    4616,
+    -1892.96,
+    -7807
+   ],
+   "start_ang": [
+    0,
+    180
+   ],
+   "end_mins": [
+    4504,
+    -1712,
+    -6306
+   ],
+   "end_maxs": [
+    4592,
+    -1544,
+    -6112
+   ],
+   "course": [
+    [
+     4616,
+     -1892.96,
+     -7807
+    ],
+    [
+     4338,
+     -1770,
+     -7030
+    ],
+    [
+     4272,
+     -1480,
+     -6420
+    ],
+    [
+     4675,
+     -1480,
+     -6420
+    ],
+    [
+     4640,
+     -1540,
+     -6330
+    ],
+    [
+     4560,
+     -1620,
+     -6295
+    ]
+   ],
+   "course_alternatives": [
+    {
+     "course": [
+      [
+       4616,
+       -1892.96,
+       -7807
+      ],
+      [
+       4476.7,
+       -1760.2,
+       -7623.6
+      ],
+      [
+       4466.9,
+       -1490.9,
+       -6947.8
+      ],
+      [
+       4609,
+       -1487.8,
+       -6663.2
+      ],
+      [
+       4628,
+       -1508,
+       -6368
+      ],
+      [
+       4617,
+       -1530,
+       -6304
+      ],
+      [
+       4592,
+       -1569,
+       -6286
+      ]
+     ],
+     "reach": 128
+    }
+   ],
+   "extra_end_zones": [
+    {
+     "end_mins": [
+      3344,
+      -1797,
+      -7810
+     ],
+     "end_maxs": [
+      3392,
+      -1749,
+      -7760
+     ],
+     "via_mins": [
+      4504,
+      -1696,
+      -6304
+     ],
+     "via_maxs": [
+      4544,
+      -1560,
+      -6208
+     ],
+     "description": "the box around jump 20's respawn point (3368, -1772.96, -7800), where the pillar teleporter sends the bot, on the tick the bot arrives there through that teleporter. A fast approach can touch the teleporter between two ticks while the origin is still east of the end zone."
+    }
+   ]
+  },
+  {
+   "name": "j20",
+   "description": "Follow the outside wall to the final platform and its frog, which ends the advanced course (the pits teleport back to the jump20 respawn point). The long strip to the final platform is a teleporting floor 16 units below the platform. The dividing wall beside it teleports on both faces. Cross it over its low end at y -1192 to -752 (top z -7152), then stay off the strip's floor all the way to the platform at y -2928 to -3232.",
+   "start_pos": [
+    3368,
+    -1772.96,
+    -7807
+   ],
+   "start_ang": [
+    0,
+    180
+   ],
+   "end_mins": [
+    2232,
+    -3232,
+    -7136
+   ],
+   "end_maxs": [
+    2624,
+    -3000,
+    -6929
+   ],
+   "course": [
+    [
+     3368,
+     -1772.96,
+     -7807
+    ],
+    [
+     2900,
+     -1150,
+     -7300
+    ],
+    [
+     2420,
+     -1300,
+     -7064
+    ],
+    [
+     2428,
+     -3164,
+     -7073
+    ]
+   ]
+  }
+ ]
+}

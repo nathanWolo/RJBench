@@ -1,0 +1,771 @@
+{
+  "name": "jump_armature_full",
+  "description": "jump_armature_final_zip, the whole map: courses 1, 2 and 3 (eight levels each) from the blue spawn room to the course 3 control point.",
+  "map": "jump_armature_final_zip",
+  "bsp": "downloads/jump_armature_final_zip/jump_armature_final_zip.bsp",
+  "map_sha256": "DFA6475D601C6DA80056B8C7B21BF29E87F97DBD1CA5BACA2573FB0FA16A3665",
+  "team": "blue",
+  "class": "soldier",
+  "start_pos": [
+    -13568.0,
+    -8000.0,
+    -9312.0
+  ],
+  "start_ang": [
+    0,
+    0
+  ],
+  "settle": 133,
+  "session_gap": 600,
+  "notes": [
+    "The run starts at the blue spawn point, at the start of course 1, level 1 (yaw 0).",
+    "The map has three courses of eight levels each. Every level but the last ends at a teleporter pad that carries the bot to the start of the next level; the pads at the end of course 1 and course 2 lead to the next course.",
+    "The stages must be completed in the order listed. A stage is complete on the first tick the bot's origin is within the box around the destination of its exit teleporter, which is where the next stage starts. The last stage is complete when the bot's origin is inside the course 3 control point's capture area.",
+    "A run's time is the number of inputs applied before the bot's origin is first inside the last stage's end zone, with every earlier stage complete.",
+    "A stage's course line runs from its start to the level's end platform and its exit teleporter. It measures progress for runs that do not finish and is not a route.",
+    "Falling into a level's fail volume teleports the bot back to that level's start. That does not lower progress, but the clock keeps running. A pad near the start of most levels leads back to the end of the previous level.",
+    "The map keeps every player's health topped up and turns off fall damage, so self-damage from rockets does not kill.",
+    "A door at the end of course 1 opens when the bot comes near it."
+  ],
+  "stages": [
+    {
+      "name": "course1_level1",
+      "description": "Course 1, level 1: from the blue spawn room; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -13568.0,
+          -8000.0,
+          -9312.0
+        ],
+        [
+          -12192.0,
+          -10112.0,
+          -8831.2
+        ],
+        [
+          -12192.0,
+          -10304.0,
+          -8815.5
+        ]
+      ],
+      "end_mins": [
+        -11456.0,
+        -12000.0,
+        -8863.0
+      ],
+      "end_maxs": [
+        -11328.0,
+        -11872.0,
+        -8735.0
+      ]
+    },
+    {
+      "name": "course1_level2",
+      "description": "Course 1, level 2: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -11392.0,
+          -11936.0,
+          -8831.0
+        ],
+        [
+          -12640.0,
+          -11648.0,
+          -8703.0
+        ],
+        [
+          -12448.0,
+          -11584.0,
+          -8687.5
+        ]
+      ],
+      "end_mins": [
+        -13440.0,
+        -13760.0,
+        -8735.0
+      ],
+      "end_maxs": [
+        -13312.0,
+        -13632.0,
+        -8607.0
+      ]
+    },
+    {
+      "name": "course1_level3",
+      "description": "Course 1, level 3: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -13376.0,
+          -13696.0,
+          -8703.0
+        ],
+        [
+          -10496.0,
+          -13696.0,
+          -8959.0
+        ],
+        [
+          -10272.0,
+          -13696.0,
+          -8943.5
+        ]
+      ],
+      "end_mins": [
+        -10784.0,
+        -10240.0,
+        -9375.0
+      ],
+      "end_maxs": [
+        -10656.0,
+        -10112.0,
+        -9247.0
+      ]
+    },
+    {
+      "name": "course1_level4",
+      "description": "Course 1, level 4: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -10720.0,
+          -10176.0,
+          -9343.0
+        ],
+        [
+          -10528.0,
+          -8064.0,
+          -7167.0
+        ],
+        [
+          -10720.0,
+          -8064.0,
+          -7151.5
+        ]
+      ],
+      "end_mins": [
+        -9763.4,
+        -14398.6,
+        -7199.0
+      ],
+      "end_maxs": [
+        -9635.4,
+        -14270.6,
+        -7071.0
+      ]
+    },
+    {
+      "name": "course1_level5",
+      "description": "Course 1, level 5: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -9699.4,
+          -14334.6,
+          -7167.0
+        ],
+        [
+          -8544.0,
+          -10752.0,
+          -7167.0
+        ],
+        [
+          -8544.0,
+          -10496.0,
+          -7151.5
+        ]
+      ],
+      "end_mins": [
+        -7136.0,
+        -14464.0,
+        -5919.0
+      ],
+      "end_maxs": [
+        -7008.0,
+        -14336.0,
+        -5791.0
+      ]
+    },
+    {
+      "name": "course1_level6",
+      "description": "Course 1, level 6: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -7072.0,
+          -14400.0,
+          -5887.0
+        ],
+        [
+          -7072.0,
+          -10304.0,
+          -9599.0
+        ],
+        [
+          -7072.0,
+          -10048.0,
+          -9583.5
+        ]
+      ],
+      "end_mins": [
+        -5600.0,
+        -14560.0,
+        -7711.0
+      ],
+      "end_maxs": [
+        -5472.0,
+        -14432.0,
+        -7583.0
+      ]
+    },
+    {
+      "name": "course1_level7",
+      "description": "Course 1, level 7: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -5536.0,
+          -14496.0,
+          -7679.0
+        ],
+        [
+          -1632.0,
+          -10528.0,
+          -8829.3
+        ],
+        [
+          -1632.0,
+          -10432.0,
+          -8815.5
+        ]
+      ],
+      "end_mins": [
+        -8576.0,
+        -5184.0,
+        -10015.0
+      ],
+      "end_maxs": [
+        -8448.0,
+        -5056.0,
+        -9887.0
+      ]
+    },
+    {
+      "name": "course1_level8",
+      "description": "Course 1, level 8: from the level's start; ends at the teleporter that leads to course 2.",
+      "course": [
+        [
+          -8512.0,
+          -5120.0,
+          -9983.0
+        ],
+        [
+          -4736.0,
+          -7488.0,
+          -10367.0
+        ],
+        [
+          -4736.0,
+          -10368.0,
+          -10351.5
+        ]
+      ],
+      "end_mins": [
+        -14688.0,
+        13888.0,
+        -7711.0
+      ],
+      "end_maxs": [
+        -14560.0,
+        14016.0,
+        -7583.0
+      ]
+    },
+    {
+      "name": "course2_level1",
+      "description": "Course 2, level 1: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -14624.0,
+          13952.0,
+          -7679.0
+        ],
+        [
+          -7392.0,
+          13952.0,
+          -7551.0
+        ],
+        [
+          -7232.0,
+          13952.0,
+          -7535.5
+        ]
+      ],
+      "end_mins": [
+        -11840.0,
+        10304.0,
+        -7583.0
+      ],
+      "end_maxs": [
+        -11712.0,
+        10432.0,
+        -7455.0
+      ]
+    },
+    {
+      "name": "course2_level2",
+      "description": "Course 2, level 2: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -11776.0,
+          10368.0,
+          -7551.0
+        ],
+        [
+          -8832.0,
+          12288.0,
+          -10623.0
+        ],
+        [
+          -8832.0,
+          12480.0,
+          -10607.5
+        ]
+      ],
+      "end_mins": [
+        -14272.0,
+        8992.0,
+        -5275.49
+      ],
+      "end_maxs": [
+        -14144.0,
+        9120.0,
+        -5147.49
+      ]
+    },
+    {
+      "name": "course2_level3",
+      "description": "Course 2, level 3: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -14208.0,
+          9056.0,
+          -5243.49
+        ],
+        [
+          -9600.0,
+          7968.0,
+          -6271.0
+        ],
+        [
+          -9600.0,
+          8128.0,
+          -6255.5
+        ]
+      ],
+      "end_mins": [
+        -11968.0,
+        5248.0,
+        -7071.0
+      ],
+      "end_maxs": [
+        -11840.0,
+        5376.0,
+        -6943.0
+      ]
+    },
+    {
+      "name": "course2_level4",
+      "description": "Course 2, level 4: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -11904.0,
+          5312.0,
+          -7039.0
+        ],
+        [
+          -13568.0,
+          5184.0,
+          -7039.0
+        ],
+        [
+          -13568.0,
+          5376.0,
+          -7023.5
+        ]
+      ],
+      "end_mins": [
+        -8160.0,
+        2688.0,
+        -6559.0
+      ],
+      "end_maxs": [
+        -8032.0,
+        2816.0,
+        -6431.0
+      ]
+    },
+    {
+      "name": "course2_level5",
+      "description": "Course 2, level 5: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -8096.0,
+          2752.0,
+          -6527.0
+        ],
+        [
+          -6752.0,
+          5312.0,
+          -7295.0
+        ],
+        [
+          -6912.0,
+          5312.0,
+          -7279.5
+        ]
+      ],
+      "end_mins": [
+        -7136.0,
+        8256.0,
+        -7327.0
+      ],
+      "end_maxs": [
+        -7008.0,
+        8384.0,
+        -7199.0
+      ]
+    },
+    {
+      "name": "course2_level6",
+      "description": "Course 2, level 6: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -7072.0,
+          8320.0,
+          -7295.0
+        ],
+        [
+          -6464.0,
+          6592.0,
+          -8959.0
+        ],
+        [
+          -6208.0,
+          6592.0,
+          -8943.5
+        ]
+      ],
+      "end_mins": [
+        -2112.0,
+        12608.0,
+        -7327.0
+      ],
+      "end_maxs": [
+        -1984.0,
+        12736.0,
+        -7199.0
+      ]
+    },
+    {
+      "name": "course2_level7",
+      "description": "Course 2, level 7: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -2048.0,
+          12672.0,
+          -7295.0
+        ],
+        [
+          -6208.0,
+          12352.0,
+          -7933.58
+        ],
+        [
+          -6336.0,
+          12352.0,
+          -7919.5
+        ]
+      ],
+      "end_mins": [
+        -5824.0,
+        14400.0,
+        -7839.0
+      ],
+      "end_maxs": [
+        -5696.0,
+        14528.0,
+        -7711.0
+      ]
+    },
+    {
+      "name": "course2_level8",
+      "description": "Course 2, level 8: from the level's start; ends at the teleporter that leads to course 3.",
+      "course": [
+        [
+          -5760.0,
+          14464.0,
+          -7807.0
+        ],
+        [
+          -224.0,
+          14464.0,
+          -7423.0
+        ],
+        [
+          448.0,
+          14464.0,
+          -7407.5
+        ]
+      ],
+      "end_mins": [
+        416.0,
+        -14912.0,
+        -7967.0
+      ],
+      "end_maxs": [
+        544.0,
+        -14784.0,
+        -7839.0
+      ]
+    },
+    {
+      "name": "course3_level1",
+      "description": "Course 3, level 1: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          480.0,
+          -14848.0,
+          -7935.0
+        ],
+        [
+          3168.0,
+          -14848.0,
+          -3967.0
+        ],
+        [
+          2944.0,
+          -14848.0,
+          -3951.5
+        ]
+      ],
+      "end_mins": [
+        7552.0,
+        -14848.0,
+        -8351.0
+      ],
+      "end_maxs": [
+        7680.0,
+        -14720.0,
+        -8223.0
+      ]
+    },
+    {
+      "name": "course3_level2",
+      "description": "Course 3, level 2: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          7616.0,
+          -14784.0,
+          -8319.0
+        ],
+        [
+          6144.0,
+          -14784.0,
+          -8063.0
+        ],
+        [
+          5952.0,
+          -14784.0,
+          -8047.5
+        ]
+      ],
+      "end_mins": [
+        -672.0,
+        -12992.0,
+        -6431.0
+      ],
+      "end_maxs": [
+        -544.0,
+        -12864.0,
+        -6303.0
+      ]
+    },
+    {
+      "name": "course3_level3",
+      "description": "Course 3, level 3: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          -608.0,
+          -12928.0,
+          -6399.0
+        ],
+        [
+          2464.0,
+          -12928.0,
+          -9983.0
+        ],
+        [
+          2304.0,
+          -12928.0,
+          -9967.5
+        ]
+      ],
+      "end_mins": [
+        8864.0,
+        -13312.0,
+        -8732.4
+      ],
+      "end_maxs": [
+        8992.0,
+        -13184.0,
+        -8604.4
+      ]
+    },
+    {
+      "name": "course3_level4",
+      "description": "Course 3, level 4: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          8928.0,
+          -13248.0,
+          -8700.4
+        ],
+        [
+          8352.0,
+          -13248.0,
+          -4479.0
+        ],
+        [
+          8512.0,
+          -13248.0,
+          -4463.5
+        ]
+      ],
+      "end_mins": [
+        416.0,
+        -10304.0,
+        -8223.0
+      ],
+      "end_maxs": [
+        544.0,
+        -10176.0,
+        -8095.0
+      ]
+    },
+    {
+      "name": "course3_level5",
+      "description": "Course 3, level 5: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          480.0,
+          -10240.0,
+          -8191.0
+        ],
+        [
+          544.0,
+          -10240.0,
+          -5887.0
+        ],
+        [
+          320.0,
+          -10240.0,
+          -5871.5
+        ]
+      ],
+      "end_mins": [
+        3392.0,
+        -11328.0,
+        -6559.0
+      ],
+      "end_maxs": [
+        3520.0,
+        -11200.0,
+        -6431.0
+      ]
+    },
+    {
+      "name": "course3_level6",
+      "description": "Course 3, level 6: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          3456.0,
+          -11264.0,
+          -6527.0
+        ],
+        [
+          10560.0,
+          -11264.0,
+          -8959.0
+        ],
+        [
+          10784.0,
+          -11264.0,
+          -8943.5
+        ]
+      ],
+      "end_mins": [
+        3392.0,
+        -9920.0,
+        -8607.0
+      ],
+      "end_maxs": [
+        3520.0,
+        -9792.0,
+        -8479.0
+      ]
+    },
+    {
+      "name": "course3_level7",
+      "description": "Course 3, level 7: from the level's start; ends at the teleporter to the next level.",
+      "course": [
+        [
+          3456.0,
+          -9856.0,
+          -8575.0
+        ],
+        [
+          9984.0,
+          -9856.0,
+          -8831.0
+        ],
+        [
+          10176.0,
+          -9856.0,
+          -8815.5
+        ]
+      ],
+      "end_mins": [
+        10816.0,
+        -14656.0,
+        -9503.0
+      ],
+      "end_maxs": [
+        10944.0,
+        -14528.0,
+        -9375.0
+      ]
+    },
+    {
+      "name": "course3_level8",
+      "description": "Course 3, level 8: from the level's start; ends in the course 3 control point's capture area at the top of the shaft.",
+      "course": [
+        [
+          10880.0,
+          -14592.0,
+          -9471.0
+        ],
+        [
+          10880.0,
+          -14592.0,
+          -2079.0
+        ]
+      ],
+      "end_mins": [
+        10112.0,
+        -15360.0,
+        -2176.0
+      ],
+      "end_maxs": [
+        11648.0,
+        -13824.0,
+        -1664.0
+      ]
+    }
+  ]
+}

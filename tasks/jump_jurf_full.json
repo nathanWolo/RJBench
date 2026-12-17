@@ -1,0 +1,445 @@
+{
+  "name": "jump_jurf_full",
+  "description": "jump_jurf_a2, the whole map: from the spawn room through jumps 1 to 21 to the control point.",
+  "map": "jump_jurf_a2",
+  "bsp": "downloads/jump_jurf_a2/jump_jurf_a2.bsp",
+  "map_sha256": "7B262810785CB0C7F755AC00BCDE4F94E23E97BA02D2E3A06D64535EED003B62",
+  "team": "red",
+  "class": "soldier",
+  "start_pos": [
+    -3330,
+    3053,
+    -985.25
+  ],
+  "start_ang": [
+    0,
+    0
+  ],
+  "settle": 133,
+  "session_gap": 600,
+  "stages": [
+    {
+      "name": "spawn",
+      "description": "The spawn room: walk east through the door (it opens as you approach) into the teleporter to jump 1.",
+      "course": [
+        [
+          -3330,
+          3053,
+          -985.25
+        ],
+        [
+          -2030,
+          3041,
+          -900
+        ]
+      ],
+      "end_mins": [
+        -2289,
+        12498.5,
+        11654
+      ],
+      "end_maxs": [
+        -2161,
+        12626.5,
+        11782
+      ]
+    },
+    {
+      "name": "jumps_1_to_5",
+      "description": "Jumps 1 to 5 and the first half of jump 6, joined end to end with no teleporter between them; ends at the teleporter at the bottom of the shaft at jump_5.",
+      "course": [
+        [
+          -2225,
+          12562.5,
+          11686
+        ],
+        [
+          186,
+          11604,
+          11606
+        ],
+        [
+          -38,
+          7387,
+          10527
+        ],
+        [
+          -3301,
+          8530,
+          10526
+        ],
+        [
+          -10000,
+          8484.6,
+          10438
+        ],
+        [
+          -10830,
+          3789.5,
+          10180
+        ],
+        [
+          -10641,
+          3793.5,
+          8448
+        ]
+      ],
+      "end_mins": [
+        -7865,
+        3730.5,
+        8364
+      ],
+      "end_maxs": [
+        -7737,
+        3858.5,
+        8492
+      ]
+    },
+    {
+      "name": "jumps_6_to_11",
+      "description": "The rest of jump 6 and jumps 7 to 11, joined end to end; ends at the teleporter in the east wall of jump 11.",
+      "course": [
+        [
+          -7801,
+          3794.5,
+          8396
+        ],
+        [
+          -3303,
+          3076,
+          8915
+        ],
+        [
+          -4121,
+          -2255,
+          8541
+        ],
+        [
+          -10218,
+          -1247,
+          9695
+        ],
+        [
+          -4591,
+          573,
+          9285
+        ],
+        [
+          -10674,
+          -4733,
+          8901
+        ],
+        [
+          -5801,
+          -7088.5,
+          9729
+        ]
+      ],
+      "end_mins": [
+        8515,
+        -171,
+        4667
+      ],
+      "end_maxs": [
+        8643,
+        -43,
+        4795
+      ]
+    },
+    {
+      "name": "jump_12",
+      "description": "Jump 12.",
+      "course": [
+        [
+          8579,
+          -107,
+          4699
+        ],
+        [
+          11846,
+          -1718,
+          2128
+        ]
+      ],
+      "end_mins": [
+        -1416,
+        2845,
+        4015
+      ],
+      "end_maxs": [
+        -1288,
+        2973,
+        4143
+      ]
+    },
+    {
+      "name": "jump_13",
+      "description": "Jump 13.",
+      "course": [
+        [
+          -1352,
+          2909,
+          4047
+        ],
+        [
+          3384,
+          3143,
+          4057
+        ]
+      ],
+      "end_mins": [
+        -3393,
+        -3408,
+        -3779
+      ],
+      "end_maxs": [
+        -3265,
+        -3280,
+        -3651
+      ]
+    },
+    {
+      "name": "jump_14",
+      "description": "Jump 14.",
+      "course": [
+        [
+          -3329,
+          -3344,
+          -3747
+        ],
+        [
+          962,
+          -3210,
+          -3735
+        ]
+      ],
+      "end_mins": [
+        -787,
+        944,
+        45
+      ],
+      "end_maxs": [
+        -659,
+        1072,
+        173
+      ]
+    },
+    {
+      "name": "jump_15",
+      "description": "Jump 15.",
+      "course": [
+        [
+          -723,
+          1008,
+          77
+        ],
+        [
+          7380,
+          1165,
+          -21
+        ]
+      ],
+      "end_mins": [
+        -6585,
+        -5544,
+        -4829
+      ],
+      "end_maxs": [
+        -6457,
+        -5416,
+        -4701
+      ]
+    },
+    {
+      "name": "jump_16",
+      "description": "Jump 16.",
+      "course": [
+        [
+          -6521,
+          -5480,
+          -4797
+        ],
+        [
+          2184,
+          -5411,
+          -2907
+        ]
+      ],
+      "end_mins": [
+        1085,
+        -3496,
+        78
+      ],
+      "end_maxs": [
+        1213,
+        -3368,
+        206
+      ]
+    },
+    {
+      "name": "jump_17",
+      "description": "Jump 17.",
+      "course": [
+        [
+          1149,
+          -3432,
+          110
+        ],
+        [
+          8170,
+          -3339,
+          -10
+        ]
+      ],
+      "end_mins": [
+        -5133,
+        -8209,
+        1305
+      ],
+      "end_maxs": [
+        -5005,
+        -8081,
+        1433
+      ]
+    },
+    {
+      "name": "jump_18",
+      "description": "Jump 18.",
+      "course": [
+        [
+          -5069,
+          -8145,
+          1337
+        ],
+        [
+          1176,
+          -7987,
+          -132
+        ]
+      ],
+      "end_mins": [
+        2876,
+        -9405,
+        -3158
+      ],
+      "end_maxs": [
+        3004,
+        -9277,
+        -3030
+      ]
+    },
+    {
+      "name": "jump_19",
+      "description": "Jump 19: doors opened by shooting buttons.",
+      "course": [
+        [
+          2940,
+          -9341,
+          -3126
+        ],
+        [
+          7135,
+          -7893,
+          -4564
+        ]
+      ],
+      "end_mins": [
+        -8490,
+        -8686,
+        4553
+      ],
+      "end_maxs": [
+        -8362,
+        -8558,
+        4681
+      ]
+    },
+    {
+      "name": "jump_20",
+      "description": "Jump 20: there is an exit teleporter at each end; either one counts. The course line goes to the west one.",
+      "course": [
+        [
+          -8426,
+          -8622,
+          4585
+        ],
+        [
+          -10954,
+          -9370,
+          4137
+        ]
+      ],
+      "end_mins": [
+        -5943,
+        9035,
+        -6937
+      ],
+      "end_maxs": [
+        -5815,
+        9163,
+        -6809
+      ]
+    },
+    {
+      "name": "jump_21",
+      "description": "Jump 21.",
+      "course": [
+        [
+          -5879,
+          9099,
+          -6905
+        ],
+        [
+          -5822,
+          1273,
+          -6841
+        ]
+      ],
+      "end_mins": [
+        -1639,
+        4980,
+        228
+      ],
+      "end_maxs": [
+        -1511,
+        5108,
+        356
+      ]
+    },
+    {
+      "name": "control_point",
+      "description": "Walk onto the control point that ends the map.",
+      "course": [
+        [
+          -1575,
+          5044,
+          260
+        ],
+        [
+          -1153,
+          5056,
+          300
+        ]
+      ],
+      "end_mins": [
+        -1255,
+        4954,
+        258
+      ],
+      "end_maxs": [
+        -1051,
+        5158,
+        462
+      ]
+    }
+  ],
+  "notes": [
+    "The run starts at a red spawn point, facing the spawn room door (east, yaw 0).",
+    "The jump numbers are the ones the map shows on screen. The map's respawn points are named one lower from jump 4 on (the point named jump_3 is the start of jump 4), and jump 3 starts at jump_2.5.",
+    "The stages must be completed in the order listed. Every stage but the last ends at a teleporter, and is complete on the first tick the bot's origin is within the box around that teleporter's destination, which is where the next stage starts. The last stage is complete when the bot's origin is inside the control point's capture area.",
+    "A run's time is the number of inputs applied before the bot's origin is first inside the last stage's end zone, with every earlier stage complete.",
+    "A stage's course line runs from its start through the respawn points of the jumps in it to its exit teleporter. It measures progress for runs that do not finish and is not a route.",
+    "Falling off a jump teleports the bot back to that jump's respawn point. That does not lower progress, but the clock keeps running.",
+    "Doors are closed and the map's logic is cleared between runs played back to back."
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "jump_beef_full",
+  "description": "jump_beef, the whole map: from the spawn room, the beginner, intermediate and advanced courses in that order.",
+  "map": "jump_beef",
+  "bsp": "downloads/jump_beef/jump_beef.bsp",
+  "map_sha256": "B2E22010B56AA03387C76396A55F2FB83CDEB72A9562ED16CFB656A747E58959",
+  "team": "blue",
+  "class": "soldier",
+  "start_pos": [5328, 3440, -3120],
+  "start_ang": [0, 180],
+  "settle": 133,
+  "session_gap": 600,
+  "stages": [
+    {
+      "name": "beginner",
+      "description": "Shoot the button above door 1 in the spawn room and go through it; jumps 1 to 8; ends at a frog that teleports back to the spawn room.",
+      "course": [
+        [2960, 2985.41, -3112],
+        [1584, 3024, -2816],
+        [-1064, 3376, -2112],
+        [-5744, 2608, -2011.17],
+        [-5432, 1840, -2064],
+        [-5736, 2000, -1112],
+        [-5684.0, 2856.0, -1089.5]
+      ],
+      "end_mins": [-5880, 2656, -1231],
+      "end_maxs": [-5488, 3056, -948]
+    },
+    {
+      "name": "intermediate_a",
+      "description": "Door 2 in the spawn room; jumps 9 and 10; ends at a teleporter up on the right that carries on to jump 11.",
+      "course": [
+        [3136, 32, -3112],
+        [2824, 56, -3112],
+        [1480, 184, -3112],
+        [1740.0, 648.0, -2225.5]
+      ],
+      "end_mins": [1552, 424, -2375],
+      "end_maxs": [1928, 872, -2076]
+    },
+    {
+      "name": "intermediate_b",
+      "description": "Jumps 11 to 14, with a moving platform at jump 13; ends at a frog that teleports back to the spawn room.",
+      "course": [
+        [3940.04, 567.945, -2372],
+        [4072, 584, -2368],
+        [7872, 368, -3608],
+        [11032, 632, -3608],
+        [12296, 569.144, -2496],
+        [13740.0, 608.0, -4696.0]
+      ],
+      "end_mins": [13584, 440, -4848],
+      "end_maxs": [13896, 776, -4544]
+    },
+    {
+      "name": "advanced",
+      "description": "Door 3 in the spawn room; jumps 15 to 20, with a door opened by shooting a button at jump 17; ends at the final frog.",
+      "course": [
+        [13078.6, -5976, -6432],
+        [12896, -5806.55, -6440],
+        [12368, -3472, -5944],
+        [9688, -2674.89, -6816],
+        [8336, -1892.96, -7800],
+        [4616, -1892.96, -7800],
+        [3368, -1772.96, -7800],
+        [2428.0, -3164.0, -7073.0]
+      ],
+      "end_mins": [2232, -3328, -7217],
+      "end_maxs": [2624, -3000, -6929]
+    }
+  ],
+  "notes": [
+    "The run starts at a blue spawn point in the spawn room, facing the three course doors (west, yaw 180).",
+    "Each door is opened by shooting the button above it; the door stays open about 4 seconds. Behind each door a teleporter leads to that course's start.",
+    "The stages must be completed in the order listed. A stage is complete on the first tick the bot's origin is inside its end zone, which is the stage's end teleporter grown by 96 units.",
+    "A run's time is the number of inputs applied before the bot's origin is first inside the last stage's end zone, with every earlier stage complete.",
+    "Moving platforms are put back at their first position and restarted at the start of every run, so their position depends only on the tick of the run."
+  ]
+}

@@ -1,0 +1,1772 @@
+{
+ "map": "jump_armature_final_zip",
+ "base": "tasks/jump_armature_full.json",
+ "description": "A three-course soldier map of 24 numbered levels (eight per course), each ending at a teleporter pad that carries the bot to the next level's start, with the last level ending at the course 3 control point.",
+ "notes": [
+  "Every level but the last ends at a teleporter pad that carries the bot to the next level's start, which is inside this jump's end zone. On most levels the pad is on the end platform; on course 1, level 8 and course 2, level 8 it is past that course's control point and leads to the next course. Course 3, level 8 ends at the course 3 control point.",
+  "Falling into a level's fail volume teleports the bot back to that level's restart point (the jump's start_pos).",
+  "Teleporters on this map keep the bot's horizontal speed: after a fail teleport the bot arrives at start_pos still moving.",
+  "The water pools at the bottom of most levels (map_entities lists them with classname 'water') each have a fail teleport on or above their surface, so dropping into one is a fail.",
+  "A pad near the start of most levels leads back to the end platform of the previous level; it does not help with the current level.",
+  "The map keeps every player's health topped up and turns off fall damage, so self-damage from rockets and long drops do not kill. It also refills the rocket launcher's clip about every 3 seconds.",
+  "A door between the course 1 control point and the pad to course 2 opens when the bot comes near it.",
+  "The bonus levels (B1 to B8, whose signs stand around the course 3 control point) are not part of this track."
+ ],
+ "jumps": [
+  {
+   "name": "course1_level1",
+   "description": "Course 1, level 1: from the level's restart point, a short walk from the blue spawn, to the level's end platform, about 2590 units south-east and 512 units up. The end pad carries the bot to the start of level 2, where the jump ends.",
+   "start_pos": [
+    -13248.0,
+    -7744.0,
+    -9343.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -11456.0,
+    -12000.0,
+    -8863.0
+   ],
+   "end_maxs": [
+    -11328.0,
+    -11872.0,
+    -8735.0
+   ],
+   "course": [
+    [
+     -13248.0,
+     -7744.0,
+     -9343.0
+    ],
+    [
+     -12192.0,
+     -10112.0,
+     -8831.2
+    ],
+    [
+     -12192.0,
+     -10304.0,
+     -8815.5
+    ]
+   ]
+  },
+  {
+   "name": "course1_level2",
+   "description": "Course 1, level 2: from the level's restart point to its end platform, about 1280 units west and 128 units up. The end pad carries the bot to the start of level 3, where the jump ends.",
+   "start_pos": [
+    -11392.0,
+    -11936.0,
+    -8831.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -13440.0,
+    -13760.0,
+    -8735.0
+   ],
+   "end_maxs": [
+    -13312.0,
+    -13632.0,
+    -8607.0
+   ],
+   "course": [
+    [
+     -11392.0,
+     -11936.0,
+     -8831.0
+    ],
+    [
+     -12640.0,
+     -11648.0,
+     -8703.0
+    ],
+    [
+     -12448.0,
+     -11584.0,
+     -8687.5
+    ]
+   ]
+  },
+  {
+   "name": "course1_level3",
+   "description": "Course 1, level 3: from the level's restart point to its end platform, about 2880 units east and 256 units down. The end pad carries the bot to the start of level 4, where the jump ends.",
+   "start_pos": [
+    -13376.0,
+    -13696.0,
+    -8703.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -10784.0,
+    -10240.0,
+    -9375.0
+   ],
+   "end_maxs": [
+    -10656.0,
+    -10112.0,
+    -9247.0
+   ],
+   "course": [
+    [
+     -13376.0,
+     -13696.0,
+     -8703.0
+    ],
+    [
+     -10496.0,
+     -13696.0,
+     -8959.0
+    ],
+    [
+     -10272.0,
+     -13696.0,
+     -8943.5
+    ]
+   ]
+  },
+  {
+   "name": "course1_level4",
+   "description": "Course 1, level 4: from the level's restart point to its end platform, about 2112 units north and 2176 units up. The end pad carries the bot to the start of level 5, where the jump ends.",
+   "start_pos": [
+    -10720.0,
+    -10176.0,
+    -9343.0
+   ],
+   "start_ang": [
+    0.0,
+    32.5
+   ],
+   "end_mins": [
+    -9763.4,
+    -14398.6,
+    -7199.0
+   ],
+   "end_maxs": [
+    -9635.4,
+    -14270.6,
+    -7071.0
+   ],
+   "course": [
+    [
+     -10720.0,
+     -10176.0,
+     -9343.0
+    ],
+    [
+     -10528.0,
+     -8064.0,
+     -7167.0
+    ],
+    [
+     -10720.0,
+     -8064.0,
+     -7151.5
+    ]
+   ]
+  },
+  {
+   "name": "course1_level5",
+   "description": "Course 1, level 5: from the level's restart point to its end platform, about 3776 units north and at about the same height. The end pad carries the bot to the start of level 6, where the jump ends.",
+   "start_pos": [
+    -9699.4,
+    -14334.6,
+    -7167.0
+   ],
+   "start_ang": [
+    0.0,
+    90.0
+   ],
+   "end_mins": [
+    -7136.0,
+    -14464.0,
+    -5919.0
+   ],
+   "end_maxs": [
+    -7008.0,
+    -14336.0,
+    -5791.0
+   ],
+   "course": [
+    [
+     -9699.4,
+     -14334.6,
+     -7167.0
+    ],
+    [
+     -9680.6,
+     -13441.9,
+     -6934.3
+    ],
+    [
+     -9549.2,
+     -13336.0,
+     -6908.0
+    ],
+    [
+     -9128.4,
+     -13336.0,
+     -6964.7
+    ],
+    [
+     -8747.8,
+     -13335.6,
+     -6894.5
+    ],
+    [
+     -8594.9,
+     -13211.6,
+     -6912.9
+    ],
+    [
+     -8603.1,
+     -12740.5,
+     -6903.3
+    ],
+    [
+     -9539.5,
+     -12369.9,
+     -6869.8
+    ],
+    [
+     -9544.0,
+     -11799.3,
+     -6885.6
+    ],
+    [
+     -9030.9,
+     -11416.1,
+     -6915.2
+    ],
+    [
+     -8708.3,
+     -11434.7,
+     -6908.9
+    ],
+    [
+     -8493.9,
+     -11322.1,
+     -6953.9
+    ],
+    [
+     -8469.3,
+     -10547.8,
+     -7148.6
+    ]
+   ]
+  },
+  {
+   "name": "course1_level6",
+   "description": "Course 1, level 6: from the level's restart point to its end platform, about 4096 units north and 3712 units down. The end pad carries the bot to the start of level 7, where the jump ends.",
+   "start_pos": [
+    -7072.0,
+    -14400.0,
+    -5887.0
+   ],
+   "start_ang": [
+    0.0,
+    90.0
+   ],
+   "end_mins": [
+    -5600.0,
+    -14560.0,
+    -7711.0
+   ],
+   "end_maxs": [
+    -5472.0,
+    -14432.0,
+    -7583.0
+   ],
+   "course": [
+    [
+     -7072.0,
+     -14400.0,
+     -5887.0
+    ],
+    [
+     -7072.0,
+     -10304.0,
+     -9599.0
+    ],
+    [
+     -7072.0,
+     -10048.0,
+     -9583.5
+    ]
+   ]
+  },
+  {
+   "name": "course1_level7",
+   "description": "Course 1, level 7: from the level's restart point to its end platform, about 5568 units north-east and 1152 units down. The end pad carries the bot to the start of level 8, where the jump ends.",
+   "start_pos": [
+    -5536.0,
+    -14496.0,
+    -7679.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    -8576.0,
+    -5184.0,
+    -10015.0
+   ],
+   "end_maxs": [
+    -8448.0,
+    -5056.0,
+    -9887.0
+   ],
+   "course": [
+    [
+     -5536.0,
+     -14496.0,
+     -7679.0
+    ],
+    [
+     -1632.0,
+     -10528.0,
+     -8829.3
+    ],
+    [
+     -1632.0,
+     -10432.0,
+     -8815.5
+    ]
+   ]
+  },
+  {
+   "name": "course1_level8",
+   "description": "Course 1, level 8: from the level's restart point to its end platform at the course 1 control point, about 4460 units south-east and 384 units down. From there the bot walks about 2880 units south, through a door that opens as it comes near, to the pad that carries it to the start of course 2, level 1, where the jump ends. The door (con8_d1, x -4864 to -4608, y -8192 to -8160) opens when the bot enters the space around it (x -4864 to -4608, y -8320 to -7808, z -10368 to -9984) and closes 0.5 seconds after the bot leaves that space.",
+   "start_pos": [
+    -8512.0,
+    -5120.0,
+    -9983.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    -14688.0,
+    13888.0,
+    -7711.0
+   ],
+   "end_maxs": [
+    -14560.0,
+    14016.0,
+    -7583.0
+   ],
+   "course": [
+    [
+     -8512.0,
+     -5120.0,
+     -9983.0
+    ],
+    [
+     -7957.9,
+     -5209.7,
+     -9979.7
+    ],
+    [
+     -7704.0,
+     -5569.7,
+     -9728.5
+    ],
+    [
+     -7720.1,
+     -6402.3,
+     -9459.6
+    ],
+    [
+     -7357.2,
+     -6478.7,
+     -9330.2
+    ],
+    [
+     -6888.4,
+     -6455.2,
+     -9298.3
+    ],
+    [
+     -6873.2,
+     -5995.7,
+     -9401.3
+    ],
+    [
+     -6138.9,
+     -5523.3,
+     -9854.8
+    ],
+    [
+     -5119.8,
+     -5497.6,
+     -9801.2
+    ],
+    [
+     -4655.9,
+     -5658.4,
+     -9818.2
+    ],
+    [
+     -4378.7,
+     -6634.0,
+     -9996.1
+    ],
+    [
+     -4530.3,
+     -7115.4,
+     -10368.0
+    ],
+    [
+     -4840.0,
+     -7999.0,
+     -10278.2
+    ],
+    [
+     -4757.3,
+     -10267.7,
+     -10348.9
+    ]
+   ]
+  },
+  {
+   "name": "course2_level1",
+   "description": "Course 2, level 1: from the level's restart point to its end platform, about 7232 units east and 128 units up. The end pad carries the bot to the start of level 2, where the jump ends.",
+   "start_pos": [
+    -14624.0,
+    13952.0,
+    -7679.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -11840.0,
+    10304.0,
+    -7583.0
+   ],
+   "end_maxs": [
+    -11712.0,
+    10432.0,
+    -7455.0
+   ],
+   "course": [
+    [
+     -14624.0,
+     13952.0,
+     -7679.0
+    ],
+    [
+     -13625.8,
+     13667.2,
+     -7468.9
+    ],
+    [
+     -12751.2,
+     13675.9,
+     -8188.3
+    ],
+    [
+     -12454.1,
+     13464.0,
+     -8014.4
+    ],
+    [
+     -12322.8,
+     13465.6,
+     -7547.2
+    ],
+    [
+     -12474.0,
+     13869.9,
+     -6883.4
+    ],
+    [
+     -12260.2,
+     13677.6,
+     -6443.0
+    ],
+    [
+     -11514.5,
+     13768.5,
+     -6517.0
+    ],
+    [
+     -10990.2,
+     14159.8,
+     -6496.3
+    ],
+    [
+     -10881.3,
+     14140.8,
+     -6455.5
+    ],
+    [
+     -9889.6,
+     13569.7,
+     -6511.7
+    ],
+    [
+     -9144.6,
+     13585.4,
+     -6932.0
+    ],
+    [
+     -8797.1,
+     13735.5,
+     -7493.2
+    ],
+    [
+     -8144.0,
+     13464.0,
+     -7431.4
+    ],
+    [
+     -7269.6,
+     13862.5,
+     -7552.0
+    ]
+   ]
+  },
+  {
+   "name": "course2_level2",
+   "description": "Course 2, level 2: from the level's restart point to its end platform, about 3520 units north-east and 3072 units down. The end pad carries the bot to the start of level 3, where the jump ends.",
+   "start_pos": [
+    -11776.0,
+    10368.0,
+    -7551.0
+   ],
+   "start_ang": [
+    0.0,
+    90.0
+   ],
+   "end_mins": [
+    -14272.0,
+    8992.0,
+    -5275.49
+   ],
+   "end_maxs": [
+    -14144.0,
+    9120.0,
+    -5147.49
+   ],
+   "course": [
+    [
+     -11776.0,
+     10368.0,
+     -7551.0
+    ],
+    [
+     -8832.0,
+     12288.0,
+     -10623.0
+    ],
+    [
+     -8832.0,
+     12480.0,
+     -10607.5
+    ]
+   ]
+  },
+  {
+   "name": "course2_level3",
+   "description": "Course 2, level 3: from the level's restart point to its end platform, about 4736 units east and 1024 units down. The end pad carries the bot to the start of level 4, where the jump ends.",
+   "start_pos": [
+    -14208.0,
+    9056.0,
+    -5247.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    -11968.0,
+    5248.0,
+    -7071.0
+   ],
+   "end_maxs": [
+    -11840.0,
+    5376.0,
+    -6943.0
+   ],
+   "course": [
+    [
+     -14208.0,
+     9056.0,
+     -5247.0
+    ],
+    [
+     -9600.0,
+     7968.0,
+     -6271.0
+    ],
+    [
+     -9600.0,
+     8128.0,
+     -6255.5
+    ]
+   ]
+  },
+  {
+   "name": "course2_level4",
+   "description": "Course 2, level 4: from the level's restart point to its end platform, about 1664 units west and at about the same height. The end pad carries the bot to the start of level 5, where the jump ends.",
+   "start_pos": [
+    -11904.0,
+    5312.0,
+    -7039.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -8160.0,
+    2688.0,
+    -6559.0
+   ],
+   "end_maxs": [
+    -8032.0,
+    2816.0,
+    -6431.0
+   ],
+   "course": [
+    [
+     -11904.0,
+     5312.0,
+     -7039.0
+    ],
+    [
+     -11518.1,
+     4923.4,
+     -6504.9
+    ],
+    [
+     -11141.4,
+     4888.0,
+     -6382.1
+    ],
+    [
+     -10336.1,
+     4888.0,
+     -7093.2
+    ],
+    [
+     -9873.7,
+     4887.8,
+     -6595.6
+    ],
+    [
+     -9901.1,
+     4422.5,
+     -6233.1
+    ],
+    [
+     -9946.1,
+     3510.0,
+     -6291.0
+    ],
+    [
+     -9965.6,
+     3353.5,
+     -6797.0
+    ],
+    [
+     -11224.9,
+     2831.5,
+     -6065.5
+    ],
+    [
+     -11480.9,
+     2711.9,
+     -7025.8
+    ],
+    [
+     -12168.5,
+     2483.3,
+     -6374.4
+    ],
+    [
+     -12761.4,
+     2313.6,
+     -6490.8
+    ],
+    [
+     -12933.6,
+     2341.4,
+     -6964.6
+    ],
+    [
+     -13153.1,
+     2449.3,
+     -6778.9
+    ],
+    [
+     -13212.6,
+     2720.3,
+     -6626.2
+    ],
+    [
+     -13080.6,
+     4676.1,
+     -6829.1
+    ],
+    [
+     -13488.5,
+     5376.8,
+     -7021.4
+    ]
+   ]
+  },
+  {
+   "name": "course2_level5",
+   "description": "Course 2, level 5: from the level's restart point to its end platform, about 2880 units north-east and 768 units down. The end pad carries the bot to the start of level 6, where the jump ends.",
+   "start_pos": [
+    -8096.0,
+    2752.0,
+    -6527.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -7136.0,
+    8256.0,
+    -7327.0
+   ],
+   "end_maxs": [
+    -7008.0,
+    8384.0,
+    -7199.0
+   ],
+   "course": [
+    [
+     -8096.0,
+     2752.0,
+     -6527.0
+    ],
+    [
+     -6752.0,
+     5312.0,
+     -7295.0
+    ],
+    [
+     -6912.0,
+     5312.0,
+     -7279.5
+    ]
+   ]
+  },
+  {
+   "name": "course2_level6",
+   "description": "Course 2, level 6: from the level's restart point to its end platform, about 1856 units south and 1664 units down. The end pad carries the bot to the start of level 7, where the jump ends.",
+   "start_pos": [
+    -7072.0,
+    8320.0,
+    -7295.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -2112.0,
+    12608.0,
+    -7327.0
+   ],
+   "end_maxs": [
+    -1984.0,
+    12736.0,
+    -7199.0
+   ],
+   "course": [
+    [
+     -7072.0,
+     8320.0,
+     -7295.0
+    ],
+    [
+     -6545.4,
+     7833.4,
+     -6844.3
+    ],
+    [
+     -6067.6,
+     7832.0,
+     -6607.7
+    ],
+    [
+     -5150.7,
+     7832.0,
+     -6809.2
+    ],
+    [
+     -4482.7,
+     7923.1,
+     -7534.7
+    ],
+    [
+     -4016.0,
+     7720.6,
+     -7003.9
+    ],
+    [
+     -4203.4,
+     7267.5,
+     -6861.6
+    ],
+    [
+     -4562.8,
+     6921.0,
+     -7258.6
+    ],
+    [
+     -5315.4,
+     6877.6,
+     -6889.9
+    ],
+    [
+     -5610.6,
+     7016.0,
+     -6994.4
+    ],
+    [
+     -5996.7,
+     7016.0,
+     -7934.8
+    ],
+    [
+     -6484.6,
+     6986.6,
+     -7603.5
+    ],
+    [
+     -6484.9,
+     6735.7,
+     -7666.1
+    ],
+    [
+     -6637.0,
+     6391.3,
+     -7192.4
+    ],
+    [
+     -7881.9,
+     6539.1,
+     -6943.7
+    ],
+    [
+     -8291.7,
+     6257.7,
+     -7183.9
+    ],
+    [
+     -8096.4,
+     6172.2,
+     -8173.9
+    ],
+    [
+     -8401.3,
+     6192.8,
+     -8728.4
+    ],
+    [
+     -8066.9,
+     6178.1,
+     -9342.1
+    ],
+    [
+     -6710.2,
+     6171.2,
+     -8858.0
+    ],
+    [
+     -6189.0,
+     6625.4,
+     -8941.6
+    ]
+   ]
+  },
+  {
+   "name": "course2_level7",
+   "description": "Course 2, level 7: from the level's restart point to its end platform, about 4160 units west and 640 units down. The end pad carries the bot to the start of level 8, where the jump ends.",
+   "start_pos": [
+    -2048.0,
+    12672.0,
+    -7295.0
+   ],
+   "start_ang": [
+    0.0,
+    90.0
+   ],
+   "end_mins": [
+    -5824.0,
+    14400.0,
+    -7839.0
+   ],
+   "end_maxs": [
+    -5696.0,
+    14528.0,
+    -7711.0
+   ],
+   "course": [
+    [
+     -2048.0,
+     12672.0,
+     -7295.0
+    ],
+    [
+     -1560.0,
+     12941.5,
+     -6887.1
+    ],
+    [
+     -1560.8,
+     13413.5,
+     -6473.5
+    ],
+    [
+     -1982.7,
+     13432.2,
+     -6097.4
+    ],
+    [
+     -1995.2,
+     12856.5,
+     -5915.4
+    ],
+    [
+     -1960.3,
+     12629.8,
+     -6014.8
+    ],
+    [
+     -2155.3,
+     12048.6,
+     -5263.9
+    ],
+    [
+     -1873.0,
+     11544.0,
+     -5442.0
+    ],
+    [
+     -1629.3,
+     11220.8,
+     -6014.9
+    ],
+    [
+     -1646.1,
+     10828.8,
+     -5975.6
+    ],
+    [
+     -1585.7,
+     10250.2,
+     -6012.4
+    ],
+    [
+     -1561.0,
+     9929.7,
+     -6105.5
+    ],
+    [
+     -1820.8,
+     9370.8,
+     -6621.2
+    ],
+    [
+     -2264.0,
+     9875.3,
+     -7549.5
+    ],
+    [
+     -2468.5,
+     10226.8,
+     -7548.2
+    ],
+    [
+     -2537.9,
+     10344.0,
+     -7932.5
+    ],
+    [
+     -3192.9,
+     10330.0,
+     -7278.2
+    ],
+    [
+     -3746.8,
+     10337.4,
+     -7289.9
+    ],
+    [
+     -4056.2,
+     10490.4,
+     -7429.6
+    ],
+    [
+     -4092.8,
+     11467.4,
+     -8474.5
+    ],
+    [
+     -4180.2,
+     11603.8,
+     -8096.1
+    ],
+    [
+     -4145.0,
+     11510.8,
+     -7607.5
+    ],
+    [
+     -4673.8,
+     11956.0,
+     -7521.1
+    ],
+    [
+     -5664.4,
+     11931.2,
+     -7700.7
+    ],
+    [
+     -6281.8,
+     12289.1,
+     -7913.0
+    ]
+   ]
+  },
+  {
+   "name": "course2_level8",
+   "description": "Course 2, level 8: from the level's restart point to its end platform at the course 2 control point, about 5536 units east and 384 units up. The pad that carries the bot to the start of course 3, level 1, where the jump ends, is about 640 units further east, past the control point.",
+   "start_pos": [
+    -5760.0,
+    14464.0,
+    -7807.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    416.0,
+    -14912.0,
+    -7967.0
+   ],
+   "end_maxs": [
+    544.0,
+    -14784.0,
+    -7839.0
+   ],
+   "course": [
+    [
+     -5760.0,
+     14464.0,
+     -7807.0
+    ],
+    [
+     -5836.1,
+     14740.8,
+     -7580.6
+    ],
+    [
+     -5403.9,
+     14810.2,
+     -6676.6
+    ],
+    [
+     -5413.8,
+     14807.2,
+     -6074.0
+    ],
+    [
+     -5352.2,
+     14810.0,
+     -5666.0
+    ],
+    [
+     -4535.4,
+     14792.6,
+     -5816.6
+    ],
+    [
+     -4427.5,
+     14813.3,
+     -6420.6
+    ],
+    [
+     -3864.0,
+     14206.6,
+     -7327.5
+    ],
+    [
+     -3881.7,
+     14461.9,
+     -7591.9
+    ],
+    [
+     -4398.9,
+     14824.0,
+     -8002.7
+    ],
+    [
+     -4293.1,
+     14824.0,
+     -8655.9
+    ],
+    [
+     -3702.8,
+     14785.6,
+     -9470.8
+    ],
+    [
+     -2879.4,
+     14499.7,
+     -9372.8
+    ],
+    [
+     -2020.6,
+     14502.9,
+     -10197.0
+    ],
+    [
+     -1588.2,
+     14813.0,
+     -9748.0
+    ],
+    [
+     -664.0,
+     14805.1,
+     -9552.6
+    ],
+    [
+     -666.2,
+     14598.5,
+     -9054.7
+    ],
+    [
+     -673.3,
+     14313.7,
+     -9050.5
+    ],
+    [
+     -925.3,
+     14104.0,
+     -8514.0
+    ],
+    [
+     -1126.0,
+     14104.0,
+     -8066.9
+    ],
+    [
+     -908.9,
+     14126.3,
+     -7559.6
+    ],
+    [
+     -720.2,
+     14104.0,
+     -7440.9
+    ],
+    [
+     -276.5,
+     14231.1,
+     -7287.4
+    ],
+    [
+     359.1,
+     14375.8,
+     -7424.0
+    ]
+   ]
+  },
+  {
+   "name": "course3_level1",
+   "description": "Course 3, level 1: from the level's restart point to its end platform, about 2688 units east and 3968 units up. The end pad carries the bot to the start of level 2, where the jump ends.",
+   "start_pos": [
+    480.0,
+    -14848.0,
+    -7935.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    7552.0,
+    -14848.0,
+    -8351.0
+   ],
+   "end_maxs": [
+    7680.0,
+    -14720.0,
+    -8223.0
+   ],
+   "course": [
+    [
+     480.0,
+     -14848.0,
+     -7935.0
+    ],
+    [
+     943.2,
+     -14476.9,
+     -7565.8
+    ],
+    [
+     1501.1,
+     -14377.0,
+     -7576.2
+    ],
+    [
+     2242.7,
+     -14800.7,
+     -7801.7
+    ],
+    [
+     2749.9,
+     -14822.6,
+     -8252.7
+    ],
+    [
+     3048.0,
+     -14744.0,
+     -8068.4
+    ],
+    [
+     2896.1,
+     -14745.1,
+     -5332.4
+    ],
+    [
+     3050.2,
+     -14955.6,
+     -4823.8
+    ],
+    [
+     3496.7,
+     -15306.0,
+     -4353.0
+    ],
+    [
+     3501.6,
+     -14997.8,
+     -4138.3
+    ],
+    [
+     3474.8,
+     -14917.2,
+     -3946.2
+    ],
+    [
+     3405.0,
+     -14792.2,
+     -3893.8
+    ],
+    [
+     3033.6,
+     -14770.1,
+     -3968.0
+    ]
+   ]
+  },
+  {
+   "name": "course3_level2",
+   "description": "Course 3, level 2: from the level's restart point to its end platform, about 1472 units west and 256 units up. The end pad carries the bot to the start of level 3, where the jump ends.",
+   "start_pos": [
+    7616.0,
+    -14784.0,
+    -8319.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -672.0,
+    -12992.0,
+    -6431.0
+   ],
+   "end_maxs": [
+    -544.0,
+    -12864.0,
+    -6303.0
+   ],
+   "course": [
+    [
+     7616.0,
+     -14784.0,
+     -8319.0
+    ],
+    [
+     6144.0,
+     -14784.0,
+     -8063.0
+    ],
+    [
+     5952.0,
+     -14784.0,
+     -8047.5
+    ]
+   ]
+  },
+  {
+   "name": "course3_level3",
+   "description": "Course 3, level 3: from the level's restart point to its end platform, about 3072 units east and 3584 units down. The end pad carries the bot to the start of level 4, where the jump ends.",
+   "start_pos": [
+    -608.0,
+    -12928.0,
+    -6399.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    8864.0,
+    -13312.0,
+    -8732.4
+   ],
+   "end_maxs": [
+    8992.0,
+    -13184.0,
+    -8604.4
+   ],
+   "course": [
+    [
+     -608.0,
+     -12928.0,
+     -6399.0
+    ],
+    [
+     2464.0,
+     -12928.0,
+     -9983.0
+    ],
+    [
+     2304.0,
+     -12928.0,
+     -9967.5
+    ]
+   ]
+  },
+  {
+   "name": "course3_level4",
+   "description": "Course 3, level 4: from the level's restart point to its end platform, about 576 units west and 4224 units up. The end pad carries the bot to the start of level 5, where the jump ends.",
+   "start_pos": [
+    8928.0,
+    -13248.0,
+    -8703.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    416.0,
+    -10304.0,
+    -8223.0
+   ],
+   "end_maxs": [
+    544.0,
+    -10176.0,
+    -8095.0
+   ],
+   "course": [
+    [
+     8928.0,
+     -13248.0,
+     -8703.0
+    ],
+    [
+     9031.5,
+     -13564.8,
+     -8699.7
+    ],
+    [
+     9400.0,
+     -13651.4,
+     -8075.8
+    ],
+    [
+     9305.8,
+     -13635.3,
+     -7655.3
+    ],
+    [
+     8865.7,
+     -13671.8,
+     -7417.0
+    ],
+    [
+     8089.1,
+     -13614.5,
+     -8062.2
+    ],
+    [
+     7768.9,
+     -13655.8,
+     -7893.4
+    ],
+    [
+     7940.0,
+     -13630.8,
+     -8533.2
+    ],
+    [
+     8183.1,
+     -13424.2,
+     -8351.4
+    ],
+    [
+     8179.9,
+     -13314.5,
+     -8538.7
+    ],
+    [
+     7944.7,
+     -13672.0,
+     -8848.8
+    ],
+    [
+     7181.7,
+     -13640.1,
+     -9214.6
+    ],
+    [
+     6951.1,
+     -13669.9,
+     -8794.1
+    ],
+    [
+     6712.0,
+     -13425.9,
+     -9214.2
+    ],
+    [
+     6040.3,
+     -13672.0,
+     -9450.8
+    ],
+    [
+     5145.0,
+     -13341.3,
+     -8454.3
+    ],
+    [
+     5479.0,
+     -13415.0,
+     -8091.4
+    ],
+    [
+     5247.2,
+     -13415.0,
+     -7397.3
+    ],
+    [
+     5353.6,
+     -13287.1,
+     -5750.2
+    ],
+    [
+     5640.0,
+     -13087.8,
+     -5678.8
+    ],
+    [
+     6554.0,
+     -13159.9,
+     -5803.2
+    ],
+    [
+     7007.8,
+     -12824.0,
+     -5946.5
+    ],
+    [
+     7780.5,
+     -12824.0,
+     -5823.9
+    ],
+    [
+     7780.8,
+     -12885.7,
+     -4609.8
+    ],
+    [
+     8016.3,
+     -12921.5,
+     -4391.4
+    ],
+    [
+     8435.4,
+     -13176.3,
+     -4462.8
+    ]
+   ]
+  },
+  {
+   "name": "course3_level5",
+   "description": "Course 3, level 5: from the level's restart point to its end platform, almost straight up, about 2304 units. The end pad carries the bot to the start of level 6, where the jump ends.",
+   "start_pos": [
+    480.0,
+    -10240.0,
+    -8191.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    3392.0,
+    -11328.0,
+    -6559.0
+   ],
+   "end_maxs": [
+    3520.0,
+    -11200.0,
+    -6431.0
+   ],
+   "course": [
+    [
+     480.0,
+     -10240.0,
+     -8191.0
+    ],
+    [
+     645.9,
+     -9927.1,
+     -8135.8
+    ],
+    [
+     1102.7,
+     -9896.9,
+     -7743.4
+    ],
+    [
+     1230.1,
+     -10306.8,
+     -7474.1
+    ],
+    [
+     1275.8,
+     -10573.9,
+     -7422.7
+    ],
+    [
+     1138.4,
+     -10600.0,
+     -6429.6
+    ],
+    [
+     1300.6,
+     -10589.2,
+     -6025.6
+    ],
+    [
+     1762.5,
+     -10599.8,
+     -5505.2
+    ],
+    [
+     2097.1,
+     -10386.0,
+     -5206.1
+    ],
+    [
+     1584.2,
+     -9942.2,
+     -4839.2
+    ],
+    [
+     728.6,
+     -9976.1,
+     -5108.4
+    ],
+    [
+     598.4,
+     -9763.5,
+     -5058.2
+    ],
+    [
+     926.9,
+     -9381.0,
+     -5079.1
+    ],
+    [
+     2242.9,
+     -9664.8,
+     -5514.4
+    ],
+    [
+     2131.7,
+     -9687.2,
+     -5994.4
+    ],
+    [
+     1529.1,
+     -9440.2,
+     -5756.4
+    ],
+    [
+     1174.9,
+     -9583.3,
+     -5865.8
+    ],
+    [
+     2295.8,
+     -9675.5,
+     -6489.1
+    ],
+    [
+     1504.0,
+     -9704.0,
+     -6910.8
+    ],
+    [
+     525.1,
+     -9722.9,
+     -6231.1
+    ],
+    [
+     379.9,
+     -9838.7,
+     -5867.8
+    ],
+    [
+     353.4,
+     -10149.2,
+     -5888.0
+    ]
+   ]
+  },
+  {
+   "name": "course3_level6",
+   "description": "Course 3, level 6: from the level's restart point to its end platform, about 7104 units east and 2432 units down. The end pad carries the bot to the start of level 7, where the jump ends.",
+   "start_pos": [
+    3456.0,
+    -11264.0,
+    -6527.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    3392.0,
+    -9920.0,
+    -8607.0
+   ],
+   "end_maxs": [
+    3520.0,
+    -9792.0,
+    -8479.0
+   ],
+   "course": [
+    [
+     3456.0,
+     -11264.0,
+     -6527.0
+    ],
+    [
+     10560.0,
+     -11264.0,
+     -8959.0
+    ],
+    [
+     10784.0,
+     -11264.0,
+     -8943.5
+    ]
+   ]
+  },
+  {
+   "name": "course3_level7",
+   "description": "Course 3, level 7: from the level's restart point to its end platform, about 6528 units east and 256 units down. The end pad carries the bot to the start of level 8, where the jump ends.",
+   "start_pos": [
+    3456.0,
+    -9856.0,
+    -8575.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    10816.0,
+    -14656.0,
+    -9503.0
+   ],
+   "end_maxs": [
+    10944.0,
+    -14528.0,
+    -9375.0
+   ],
+   "course": [
+    [
+     3456.0,
+     -9856.0,
+     -8575.0
+    ],
+    [
+     9984.0,
+     -9856.0,
+     -8831.0
+    ],
+    [
+     10176.0,
+     -9856.0,
+     -8815.5
+    ]
+   ]
+  },
+  {
+   "name": "course3_level8",
+   "description": "Course 3, level 8: from the level's restart point at the bottom of the shaft, straight up about 7400 units to its top. The jump ends in the course 3 control point's capture area at the top of the shaft.",
+   "start_pos": [
+    10880.0,
+    -14592.0,
+    -9471.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    10112.0,
+    -15360.0,
+    -2176.0
+   ],
+   "end_maxs": [
+    11648.0,
+    -13824.0,
+    -1664.0
+   ],
+   "course": [
+    [
+     10880.0,
+     -14592.0,
+     -9471.0
+    ],
+    [
+     10880.0,
+     -14592.0,
+     -2079.0
+    ]
+   ]
+  }
+ ]
+}

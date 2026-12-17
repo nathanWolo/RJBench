@@ -1,0 +1,10 @@
+*
+!pyproject.toml
+!uv.lock
+!harness/*.py
+!tasks/*.json
+!tasks/jumps/*.json
+!suites/completion.json
+!plugin/rjb_replay.sp
+!docker/entrypoint.sh
+!docker/selftest.py

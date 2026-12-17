@@ -1,0 +1,10 @@
+[project]
+name = "rjbench"
+version = "1.0.0"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "imageio-ffmpeg>=0.8.1",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+]

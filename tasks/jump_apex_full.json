@@ -1,0 +1,1137 @@
+{
+  "name": "jump_apex_full",
+  "description": "jump_apex_b1, the whole map: from the spawn room through jumps 1 to 20 to the control point.",
+  "map": "jump_apex_b1",
+  "bsp": "downloads/jump_apex_b1/jump_apex_b1.bsp",
+  "map_sha256": "181892B232A9631E4A85053A12B95918DB1CBE70FF9961170E59FCD5B966BA45",
+  "team": "blue",
+  "class": "soldier",
+  "start_pos": [
+    3456.0,
+    -256.0,
+    1.0
+  ],
+  "start_ang": [
+    0.0,
+    180.0
+  ],
+  "settle": 133,
+  "stages": [
+    {
+      "name": "jump_1",
+      "description": "Jump 1: walk west from the spawn room along the corridor to jump 1's respawn point at the south end of the first room, then cross the 2,000-unit pit to the north (its floor teleports back to that respawn point, with water under it) to the ledge at its far end, and walk down the sloping tunnel north of that ledge into the room of jump 2's respawn point.",
+      "course": [
+        [
+          3456.0,
+          -256.0,
+          1.0
+        ],
+        [
+          800.0,
+          -256.0,
+          0.0
+        ],
+        [
+          384.0,
+          128.0,
+          1.0
+        ],
+        [
+          0.0,
+          1300.0,
+          0.0
+        ],
+        [
+          0.0,
+          2560.0,
+          0.0
+        ],
+        [
+          0.0,
+          3200.0,
+          -128.0
+        ],
+        [
+          0.0,
+          3840.0,
+          -256.0
+        ]
+      ],
+      "end_mins": [
+        -512.0,
+        3584.0,
+        -264.0
+      ],
+      "end_maxs": [
+        512.0,
+        4096.0,
+        0.0
+      ]
+    },
+    {
+      "name": "jump_2",
+      "description": "Jump 2: from the respawn point at the east end of the room, cross the 3,000-unit pit to the west (its floor teleports back here, and so does the top of the beam across it at x -1152 to -1024) to the long platform along the west wall, then walk south along that platform to its wide south end, where jump 3's respawn point is.",
+      "course": [
+        [
+          -384.0,
+          3968.0,
+          -255.0
+        ],
+        [
+          -2000.0,
+          3700.0,
+          0.0
+        ],
+        [
+          -3968.0,
+          3600.0,
+          0.0
+        ],
+        [
+          -4100.0,
+          2600.0,
+          0.0
+        ],
+        [
+          -3968.0,
+          1664.0,
+          0.0
+        ]
+      ],
+      "end_mins": [
+        -4352.0,
+        1280.0,
+        -8.0
+      ],
+      "end_maxs": [
+        -3584.0,
+        2048.0,
+        256.0
+      ]
+    },
+    {
+      "name": "jump_3",
+      "description": "Jump 3: from the respawn point at the south end of the platform along the room's west side, cross the pit to the south-east (its floor teleports back here) to the platform along the room's south side (x -3800 to -2800, floor z -384), then walk west up the steps beyond it and drop off their far end into the room of jump 4's respawn point (floor z -896).",
+      "course": [
+        [
+          -3712.0,
+          1920.0,
+          1.0
+        ],
+        [
+          -3300.0,
+          1300.0,
+          -200.0
+        ],
+        [
+          -3300.0,
+          600.0,
+          -384.0
+        ],
+        [
+          -4400.0,
+          700.0,
+          128.0
+        ],
+        [
+          -5568.0,
+          768.0,
+          -896.0
+        ]
+      ],
+      "end_mins": [
+        -6144.0,
+        512.0,
+        -904.0
+      ],
+      "end_maxs": [
+        -4992.0,
+        1024.0,
+        -640.0
+      ]
+    },
+    {
+      "name": "jump_4",
+      "description": "Jump 4: from the respawn point, go north off the room's north edge and down and west across the tall room beyond to the east end of the lower corridor, about 1,900 units lower (floor z -2816). The tall room's floor (z -2816 to -2688), the pit in front of the corridor's east end (x -7680 to -7040, with water under it) and the thin planes at z -768 over that pit and at z -1792 over the corridor's end all teleport back here. Then walk west along the corridor into the room of jump 5's respawn point.",
+      "course": [
+        [
+          -5888.0,
+          896.0,
+          -895.0
+        ],
+        [
+          -6200.0,
+          2600.0,
+          -1500.0
+        ],
+        [
+          -7400.0,
+          3840.0,
+          -2500.0
+        ],
+        [
+          -7900.0,
+          3840.0,
+          -2816.0
+        ],
+        [
+          -8700.0,
+          3840.0,
+          -2816.0
+        ],
+        [
+          -9664.0,
+          3840.0,
+          -2816.0
+        ]
+      ],
+      "end_mins": [
+        -10112.0,
+        3584.0,
+        -2824.0
+      ],
+      "end_maxs": [
+        -9216.0,
+        4480.0,
+        -2560.0
+      ]
+    },
+    {
+      "name": "jump_5",
+      "description": "Jump 5: the south side of the respawn room is a player-clip wall up to z -1792, and the top of that wall teleports back here. Rocket jump up over it and fly about 3,000 units south over the pit beyond (its floor teleports back here) to the room at its far end, about 1,150 units higher (floor z -1664), then walk south along the corridor from that room to jump 6's respawn point.",
+      "course": [
+        [
+          -9472.0,
+          3968.0,
+          -2815.0
+        ],
+        [
+          -9728.0,
+          3400.0,
+          -1700.0
+        ],
+        [
+          -9728.0,
+          1500.0,
+          -1700.0
+        ],
+        [
+          -9728.0,
+          250.0,
+          -1664.0
+        ],
+        [
+          -9856.0,
+          -500.0,
+          -1664.0
+        ],
+        [
+          -9712.0,
+          -1168.0,
+          -1664.0
+        ]
+      ],
+      "end_mins": [
+        -10208.0,
+        -1408.0,
+        -1672.0
+      ],
+      "end_maxs": [
+        -9216.0,
+        -928.0,
+        -1408.0
+      ]
+    },
+    {
+      "name": "jump_6",
+      "description": "Jump 6: from the respawn point on the island in the flooded room (the teleport over the water's surface at z -2048 to -2016 and the thin teleporting pads and steps at z -1984 to -1727 around the island send you back here), get to the ledge along the room's east wall north of the island (x -9216 to -8064, y -896 to -128, floor z -1664), where jump 7's respawn point is at its east end.",
+      "course": [
+        [
+          -9728.0,
+          -1280.0,
+          -1663.0
+        ],
+        [
+          -9728.0,
+          -1900.0,
+          -1700.0
+        ],
+        [
+          -10496.0,
+          -1700.0,
+          -1700.0
+        ],
+        [
+          -10496.0,
+          -600.0,
+          -1700.0
+        ],
+        [
+          -9248.0,
+          -512.0,
+          -1664.0
+        ],
+        [
+          -8640.0,
+          -512.0,
+          -1664.0
+        ]
+      ],
+      "end_mins": [
+        -9216.0,
+        -896.0,
+        -1672.0
+      ],
+      "end_maxs": [
+        -8064.0,
+        -128.0,
+        -1408.0
+      ]
+    },
+    {
+      "name": "jump_7",
+      "description": "Jump 7: from the respawn point at the east end of the ledge, go east and then about 8,500 units south to the ledge at the far south end of the large room beyond (x -7520 to -6560, y -9696 to -9248), keeping off the teleporting floors (z -2048 to -1920 east of the start, z -1152 to -1024 in the large room) and the thin teleporting planes. A strip of water 96 units deep runs south at x -7296 to -6784, y -4224 to -1952, z -352 to -256, with a teleporting plane on its bottom. From that ledge walk the corridor south and east to the room of jump 8's respawn point.",
+      "course": [
+        [
+          -8064.0,
+          -512.0,
+          -1663.0
+        ],
+        [
+          -7040.0,
+          -640.0,
+          -1664.0
+        ],
+        [
+          -7040.0,
+          -1950.0,
+          -300.0
+        ],
+        [
+          -7040.0,
+          -4300.0,
+          -300.0
+        ],
+        [
+          -7040.0,
+          -9000.0,
+          -700.0
+        ],
+        [
+          -7040.0,
+          -9500.0,
+          -896.0
+        ],
+        [
+          -6300.0,
+          -10400.0,
+          -768.0
+        ],
+        [
+          -4600.0,
+          -10750.0,
+          -640.0
+        ],
+        [
+          -3952.0,
+          -10752.0,
+          -640.0
+        ]
+      ],
+      "end_mins": [
+        -4320.0,
+        -11232.0,
+        -648.0
+      ],
+      "end_maxs": [
+        -3584.0,
+        -10272.0,
+        -384.0
+      ]
+    },
+    {
+      "name": "jump_8",
+      "description": "Jump 8: from the respawn point, cross the 2,300-unit pit to the east (its floor teleports back here, with water under it) and the block beyond it into the room on the far side (x -768 to 256, floor z -640); the plane at z 128 over that room and the pit past its east side (x 256 to 1152) teleport back here too. Then walk south along the corridor from that room to the ledge of jump 9's respawn point.",
+      "course": [
+        [
+          -3712.0,
+          -10752.0,
+          -639.0
+        ],
+        [
+          -2400.0,
+          -10752.0,
+          -500.0
+        ],
+        [
+          700.0,
+          -10752.0,
+          -400.0
+        ],
+        [
+          200.0,
+          -10752.0,
+          -640.0
+        ],
+        [
+          -300.0,
+          -11800.0,
+          -640.0
+        ],
+        [
+          -400.0,
+          -12800.0,
+          -640.0
+        ]
+      ],
+      "end_mins": [
+        -768.0,
+        -13280.0,
+        -648.0
+      ],
+      "end_maxs": [
+        0.0,
+        -12320.0,
+        -384.0
+      ]
+    },
+    {
+      "name": "jump_9",
+      "description": "Jump 9: from the respawn point on the ledge, go west over the pit beside it (x -2688 to -768, y -14080 to -12288; its floor teleports back here, and so do the teleports over it at x -2295 to -2048 and -1408 to -1152), then south and east over the 4,000-unit pit along the map's south side (x 0 to 3968; its floor teleports back here, with water under it) to the ledge at its east end; from there walk east and north along the corridor to the room of jump 10's respawn point.",
+      "course": [
+        [
+          -640.0,
+          -12800.0,
+          -639.0
+        ],
+        [
+          -2200.0,
+          -12800.0,
+          -400.0
+        ],
+        [
+          -2200.0,
+          -14600.0,
+          -600.0
+        ],
+        [
+          2000.0,
+          -14850.0,
+          -600.0
+        ],
+        [
+          4100.0,
+          -14850.0,
+          -640.0
+        ],
+        [
+          6400.0,
+          -14700.0,
+          -384.0
+        ],
+        [
+          6400.0,
+          -12350.0,
+          -384.0
+        ]
+      ],
+      "end_mins": [
+        6016.0,
+        -12672.0,
+        -392.0
+      ],
+      "end_maxs": [
+        6784.0,
+        -12032.0,
+        -128.0
+      ]
+    },
+    {
+      "name": "jump_10",
+      "description": "Jump 10: from the respawn point, go north over the pit in front of the room (its floor teleports back here, with water under it) and down the shaft beyond it, about 2,200 units, past the teleporting columns and planes in it, to the floor on the north side of its bottom (z -2560; the bottom of the shaft south of that floor teleports back here, with water under it); from there walk north and west along the corridor to the room of jump 11's respawn point.",
+      "course": [
+        [
+          6400.0,
+          -12160.0,
+          -383.0
+        ],
+        [
+          6400.0,
+          -11000.0,
+          -300.0
+        ],
+        [
+          6400.0,
+          -10200.0,
+          -1500.0
+        ],
+        [
+          6400.0,
+          -9200.0,
+          -2560.0
+        ],
+        [
+          6400.0,
+          -8100.0,
+          -2560.0
+        ],
+        [
+          4224.0,
+          -8064.0,
+          -2560.0
+        ]
+      ],
+      "end_mins": [
+        3968.0,
+        -8576.0,
+        -2568.0
+      ],
+      "end_maxs": [
+        4480.0,
+        -7552.0,
+        -2304.0
+      ]
+    },
+    {
+      "name": "jump_11",
+      "description": "Jump 11: from the respawn point, cross the 2,800-unit pit to the west (its floor teleports back here, with water under it) to the shallow water at the foot of the shaft at x 256 to 1024, climb the shaft about 4,400 units to its top, then walk west along the corridor and north along the walkway across the pool room to the ledge of jump 12's respawn point.",
+      "course": [
+        [
+          4096.0,
+          -7680.0,
+          -2559.0
+        ],
+        [
+          2500.0,
+          -8064.0,
+          -2600.0
+        ],
+        [
+          640.0,
+          -8064.0,
+          -2600.0
+        ],
+        [
+          640.0,
+          -8064.0,
+          1800.0
+        ],
+        [
+          -1000.0,
+          -8064.0,
+          1792.0
+        ],
+        [
+          -1792.0,
+          -8000.0,
+          1408.0
+        ],
+        [
+          -1792.0,
+          -5250.0,
+          1408.0
+        ]
+      ],
+      "end_mins": [
+        -2273.0,
+        -5760.0,
+        1400.0
+      ],
+      "end_maxs": [
+        -1311.0,
+        -4736.0,
+        1664.0
+      ]
+    },
+    {
+      "name": "jump_12",
+      "description": "Jump 12: from the respawn point, go north across the pit in front of the ledge (its floor at z 512 to 640 teleports back here) into the rooms beyond, whose floors and the many thin planes in them teleport back here, then east along the passage above the teleporting floor at z 1152 to 1280 (water under it) to the ledge at x 1792 (floor z 1408); from there walk east along the corridors to the room of jump 13's respawn point.",
+      "course": [
+        [
+          -1792.0,
+          -4864.0,
+          1409.0
+        ],
+        [
+          -1792.0,
+          -3500.0,
+          1600.0
+        ],
+        [
+          -1792.0,
+          -2700.0,
+          1700.0
+        ],
+        [
+          0.0,
+          -2700.0,
+          1500.0
+        ],
+        [
+          1900.0,
+          -2700.0,
+          1408.0
+        ],
+        [
+          4800.0,
+          -2650.0,
+          1408.0
+        ],
+        [
+          7600.0,
+          -2800.0,
+          1664.0
+        ],
+        [
+          7700.0,
+          -4500.0,
+          1664.0
+        ],
+        [
+          8704.0,
+          -5100.0,
+          1664.0
+        ]
+      ],
+      "end_mins": [
+        8320.0,
+        -5376.0,
+        1656.0
+      ],
+      "end_maxs": [
+        9088.0,
+        -4864.0,
+        1920.0
+      ]
+    },
+    {
+      "name": "jump_13",
+      "description": "Jump 13: from the respawn point, go about 8,500 units south along the long pit (x 8192 to 9216; its floor teleports back here, with water under it), then east and about 5,000 units back north along the second pit (x 9856 to 11648; its floor teleports back here, with water under it) to the ledge at its north end; from there walk north and east to jump 14's respawn point.",
+      "course": [
+        [
+          8448.0,
+          -5120.0,
+          1665.0
+        ],
+        [
+          8704.0,
+          -9000.0,
+          1700.0
+        ],
+        [
+          8704.0,
+          -14000.0,
+          1700.0
+        ],
+        [
+          10700.0,
+          -14000.0,
+          1700.0
+        ],
+        [
+          10700.0,
+          -8000.0,
+          1664.0
+        ],
+        [
+          10700.0,
+          -6000.0,
+          1664.0
+        ],
+        [
+          13760.0,
+          -5900.0,
+          1664.0
+        ]
+      ],
+      "end_mins": [
+        12800.0,
+        -6144.0,
+        1656.0
+      ],
+      "end_maxs": [
+        14720.0,
+        -5504.0,
+        1920.0
+      ]
+    },
+    {
+      "name": "jump_14",
+      "description": "Jump 14: from the respawn point, get down about 2,800 units to the room north of the tall shaft (shaft x 12928 to 15488, y -4736 to -1792; room y -1280 to 512), keeping off the teleporting floors and planes on the way: the plane at z 1600 south of the start, the floor of the room to the south (z 512 to 640), the planes north of the start at z 512 to 641, the shaft's layered floors and its bottom at z -1408 to -1280. From that room swim west through the flooded passage and walk south and west to the room of jump 15's respawn point.",
+      "course": [
+        [
+          14208.0,
+          -6016.0,
+          1665.0
+        ],
+        [
+          14208.0,
+          -8200.0,
+          1200.0
+        ],
+        [
+          14208.0,
+          -5000.0,
+          700.0
+        ],
+        [
+          14208.0,
+          -3200.0,
+          0.0
+        ],
+        [
+          14208.0,
+          -1500.0,
+          -1152.0
+        ],
+        [
+          14208.0,
+          -500.0,
+          -1300.0
+        ],
+        [
+          12800.0,
+          -400.0,
+          -1600.0
+        ],
+        [
+          12288.0,
+          -1000.0,
+          -1600.0
+        ],
+        [
+          12288.0,
+          -2000.0,
+          -1152.0
+        ],
+        [
+          12288.0,
+          -2850.0,
+          -1152.0
+        ],
+        [
+          10752.0,
+          -2816.0,
+          -1152.0
+        ]
+      ],
+      "end_mins": [
+        10240.0,
+        -3200.0,
+        -1160.0
+      ],
+      "end_maxs": [
+        11264.0,
+        -2432.0,
+        -896.0
+      ]
+    },
+    {
+      "name": "jump_15",
+      "description": "Jump 15: from the respawn point, go north through the rooms beyond, keeping off their teleporting surfaces: the 45-degree slope that rises north from the respawn room (x 10240 to 11392, from y -2432 at z -1280 to y -896 at z 256), the floor at its top (z 256, x 10368 to 11392) and the floors of the next two rooms (z -896 to -768, with water under them). The jump ends in the room of jump 16's respawn point, which you enter by dropping from the low duct in its east wall (a round pipe at x 10624 to 11136, y 5028 to 5212, whose bottom is at z -224), reached through the water channel east of it.",
+      "course": [
+        [
+          10368.0,
+          -2560.0,
+          -1151.0
+        ],
+        [
+          10600.0,
+          -1700.0,
+          -500.0
+        ],
+        [
+          10900.0,
+          -640.0,
+          256.0
+        ],
+        [
+          10900.0,
+          0.0,
+          0.0
+        ],
+        [
+          10432.0,
+          768.0,
+          0.0
+        ],
+        [
+          12000.0,
+          1600.0,
+          0.0
+        ],
+        [
+          12000.0,
+          3500.0,
+          -300.0
+        ],
+        [
+          12000.0,
+          5100.0,
+          -320.0
+        ],
+        [
+          10800.0,
+          5100.0,
+          -230.0
+        ],
+        [
+          10000.0,
+          5100.0,
+          -768.0
+        ]
+      ],
+      "end_mins": [
+        9344.0,
+        4864.0,
+        -776.0
+      ],
+      "end_maxs": [
+        10624.0,
+        5632.0,
+        -512.0
+      ]
+    },
+    {
+      "name": "jump_16",
+      "description": "Jump 16: from the respawn point, go about 7,000 units north over the long room, whose floors and thin planes teleport back here (water lies at its bottom), to the high landing at its north-east end (x 10752 to 11776, y 12288 to 13312), then walk east along the corridor and down into the corridor of jump 17's respawn point.",
+      "course": [
+        [
+          9984.0,
+          5504.0,
+          -767.0
+        ],
+        [
+          9984.0,
+          9000.0,
+          500.0
+        ],
+        [
+          11200.0,
+          12800.0,
+          768.0
+        ],
+        [
+          13500.0,
+          13100.0,
+          500.0
+        ],
+        [
+          15744.0,
+          13100.0,
+          -256.0
+        ],
+        [
+          15744.0,
+          12100.0,
+          -256.0
+        ]
+      ],
+      "end_mins": [
+        15488.0,
+        10912.0,
+        -264.0
+      ],
+      "end_maxs": [
+        16000.0,
+        13312.0,
+        0.0
+      ]
+    },
+    {
+      "name": "jump_17",
+      "description": "Jump 17: walk south from the respawn point into the wall: the teleport on its face sends you to the platform in the pit (des_jump17b). From there go south over the pit (its floor teleports back to the respawn point in the corridor, with water under it) to the passage that runs west from the room's south end (y 8192 to 8576, z 512 to 896); follow it west and drop down the shaft at its west end (x 8192 to 8704, y 8960 to 9472) into the east end of the corridor of jump 18's respawn point.",
+      "course": [
+        [
+          15744.0,
+          11136.0,
+          -255.0
+        ],
+        [
+          15744.0,
+          10920.0,
+          -255.0
+        ],
+        [
+          12416.0,
+          12288.0,
+          -255.0
+        ],
+        [
+          12800.0,
+          9500.0,
+          500.0
+        ],
+        [
+          12800.0,
+          8400.0,
+          2400.0
+        ],
+        [
+          11000.0,
+          8384.0,
+          600.0
+        ],
+        [
+          9000.0,
+          8384.0,
+          600.0
+        ],
+        [
+          8448.0,
+          9216.0,
+          -1280.0
+        ],
+        [
+          6400.0,
+          9216.0,
+          -1280.0
+        ]
+      ],
+      "end_mins": [
+        4096.0,
+        8960.0,
+        -1288.0
+      ],
+      "end_maxs": [
+        8704.0,
+        9472.0,
+        -1024.0
+      ]
+    },
+    {
+      "name": "jump_18",
+      "description": "Jump 18: from the respawn point at the west end of the corridor, drop off the corridor's south edge into the large room below and cross it east, keeping off its teleporting floors and planes, to the ledge at its north-east corner (floor z -1280), just south of the corridor and sealed from it by a player-clip wall. Drop down the shaft at that ledge's east end (x 8192 to 8704, y 8320 to 8832) to the corridor below (floor z -1920) and walk north and west along it to the room of jump 19's respawn point.",
+      "course": [
+        [
+          4608.0,
+          9088.0,
+          -1279.0
+        ],
+        [
+          4608.0,
+          8500.0,
+          -1600.0
+        ],
+        [
+          5500.0,
+          7000.0,
+          -1700.0
+        ],
+        [
+          6400.0,
+          7000.0,
+          -1350.0
+        ],
+        [
+          6400.0,
+          8576.0,
+          -1300.0
+        ],
+        [
+          8448.0,
+          8576.0,
+          -1280.0
+        ],
+        [
+          8448.0,
+          8576.0,
+          -1920.0
+        ],
+        [
+          8448.0,
+          9500.0,
+          -1920.0
+        ],
+        [
+          8448.0,
+          12900.0,
+          -1920.0
+        ],
+        [
+          6528.0,
+          13056.0,
+          -1920.0
+        ]
+      ],
+      "end_mins": [
+        6272.0,
+        12672.0,
+        -1928.0
+      ],
+      "end_maxs": [
+        6784.0,
+        13440.0,
+        -1664.0
+      ]
+    },
+    {
+      "name": "jump_19",
+      "description": "Jump 19: from the respawn point, go north and then about 5,400 units west along the long room (its floor teleports back here, with water under it, and so do the thin horizontal planes over it at x 6016 to 6272, z -1280; x 5120 to 5376, z -1152; and x 2304 to 2368, z -1024), across the deep shaft at its west end (x 1280 to 2304) to the ledge on the far side; from there walk west and south along the corridors to the room of jump 20's respawn point.",
+      "course": [
+        [
+          6656.0,
+          13312.0,
+          -1919.0
+        ],
+        [
+          6528.0,
+          14600.0,
+          -1900.0
+        ],
+        [
+          4000.0,
+          14600.0,
+          -1900.0
+        ],
+        [
+          2300.0,
+          14600.0,
+          -2200.0
+        ],
+        [
+          1100.0,
+          14600.0,
+          -2560.0
+        ],
+        [
+          300.0,
+          14600.0,
+          -2560.0
+        ],
+        [
+          -160.0,
+          14000.0,
+          -2560.0
+        ],
+        [
+          -160.0,
+          12700.0,
+          -2560.0
+        ],
+        [
+          -3600.0,
+          12700.0,
+          -2560.0
+        ],
+        [
+          -3600.0,
+          11400.0,
+          -2048.0
+        ],
+        [
+          -3456.0,
+          10624.0,
+          -2048.0
+        ]
+      ],
+      "end_mins": [
+        -3840.0,
+        10112.0,
+        -2056.0
+      ],
+      "end_maxs": [
+        -3069.0,
+        11136.0,
+        -1792.0
+      ]
+    },
+    {
+      "name": "jump_20",
+      "description": "Jump 20, the last: from the respawn point, drop east into the room below, climb the shaft at its east end (x -1280 to 896), then go west along the corridor above the teleporting floor at z -1152 (its side walls at y 10112 to 10256 and 10992 to 11136 teleport too) and over the large room at the west end (its floor at z -1280 to -1152 teleports back here) to the final platform with the control point (floor z -256).",
+      "course": [
+        [
+          -3200.0,
+          10624.0,
+          -2047.0
+        ],
+        [
+          -1600.0,
+          10624.0,
+          -2600.0
+        ],
+        [
+          300.0,
+          10624.0,
+          -2500.0
+        ],
+        [
+          300.0,
+          10624.0,
+          -900.0
+        ],
+        [
+          -2800.0,
+          10624.0,
+          -1000.0
+        ],
+        [
+          -5400.0,
+          10624.0,
+          -800.0
+        ],
+        [
+          -9000.0,
+          10624.0,
+          -400.0
+        ],
+        [
+          -10800.0,
+          10624.0,
+          -256.0
+        ],
+        [
+          -11736.0,
+          10624.0,
+          -256.0
+        ]
+      ],
+      "end_mins": [
+        -12864.0,
+        9632.0,
+        -264.0
+      ],
+      "end_maxs": [
+        -11104.0,
+        11616.0,
+        0.0
+      ]
+    },
+    {
+      "name": "control_point",
+      "description": "Walk onto the control point on the final platform.",
+      "course": [
+        [
+          -11736.0,
+          10624.0,
+          -256.0
+        ],
+        [
+          -11136.0,
+          10624.0,
+          -240.0
+        ]
+      ],
+      "end_mins": [
+        -11392.0,
+        10368.0,
+        -256.0
+      ],
+      "end_maxs": [
+        -10880.0,
+        10880.0,
+        256.0
+      ]
+    }
+  ],
+  "notes": [
+    "The run starts at the blue spawn point in the spawn room, facing west (yaw 180) towards the corridor to jump 1.",
+    "The jump numbers are the map's respawn point names, des_jump1 to des_jump20. The jumps are joined end to end by corridors; the map has no exit teleporters.",
+    "The stages must be completed in the order listed. Each jump's stage is complete on the first tick the bot's origin is inside the start platform or start room of the next jump (for jump 20, the final platform). The last stage is complete when the bot's origin is inside the control point's capture area.",
+    "A run's time is the number of inputs applied before the bot's origin is first inside the last stage's end zone, with every earlier stage complete.",
+    "A stage's course line runs from its jump's respawn point to the next one. It measures progress for runs that do not finish and is not a route.",
+    "Falling off a jump, or touching one of its teleport triggers, teleports the bot back to that jump's respawn point. That does not lower progress, but the clock keeps running.",
+    "Jump 17 starts at des_jump17a in a corridor; the teleport on the face of that corridor's south wall sends you to des_jump17b on the platform in the pit, where the jump proper begins.",
+    "func_regenerate volumes cover most of the course and refill health and rockets. A trigger_hurt with damage -2000 covers the whole map and heals."
+  ]
+}

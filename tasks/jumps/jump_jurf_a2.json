@@ -1,0 +1,1097 @@
+{
+ "map": "jump_jurf_a2",
+ "base": "tasks/jump_jurf_full.json",
+ "description": "A soldier rocket-jump map of 21 numbered jumps: jumps 1 to 11 are joined end to end by corridors, and from jump 11 on every jump ends in an exit teleporter to the next.",
+ "notes": [
+  "The map's respawn points (info_teleport_destination) are named one lower than the on-screen jump numbers from jump 4 on: the point named jump_3 is the start of jump 4, and so on up to jump_19 for jump 20. Jump 3 starts at jump_2.5, and jump 21 restarts at jump_20_failed.",
+  "Jumps 1 to 10 have no exit teleporter: each ends where the next one starts, so after landing at the far end of a jump you walk on through the connecting corridor to the next jump's respawn point, whose box is the end zone. From jump 11 on, a jump ends in an exit teleporter that sends you to the next jump's respawn point.",
+  "Falling off a jump teleports you back to that jump's own respawn point. In jump 6, falling in the second part (after the teleporter at the bottom of the shaft) sends you back to the top of the shaft.",
+  "Jump 4: the pool in the middle of the corridor is water. map_entities lists water as volumes with classname 'water', and the renders draw it in translucent blue.",
+  "Jump 19 has four doors. Each of the two doors in the upper corridor (x 5790 and x 7504) opens for about 2 seconds when you shoot the button on the wall beside it. The buttons are centered at (5789.5, -8983.5, -2753.5) for the door at x 5790 and (7502.5, -8983.5, -2753.5) for the door at x 7504. The two doors in the lower corridor (x 8328 to 8715) open only while two buttons in the big east room are both active: one on the east wall near (10590, -9254, -3025) and one on the north wall near (9886, -7443, -2954). Each button stays active for 6 seconds after it is shot, and the doors close when the first of the two runs out. Doors are closed and the map's logic is cleared between runs played back to back.",
+  "Jump 20 has an exit teleporter at each end of its room; both send you to the start of jump 21 and either one completes it."
+ ],
+ "jumps": [
+  {
+   "name": "j01",
+   "description": "Jump 1: from the respawn point at the west end of the first long room, rocket jump east over the drop to the platform at the east end, then walk the corridor east and south to the start of jump 2.",
+   "start_pos": [
+    -2225.0,
+    12562.5,
+    11686.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    122.0,
+    11540.0,
+    11574.0
+   ],
+   "end_maxs": [
+    250.0,
+    11668.0,
+    11702.0
+   ],
+   "course": [
+    [
+     -2225.0,
+     12562.5,
+     11686.0
+    ],
+    [
+     -540,
+     12720,
+     11595
+    ],
+    [
+     360,
+     12700,
+     11595
+    ],
+    [
+     360,
+     11800,
+     11595
+    ],
+    [
+     186,
+     11604,
+     11606
+    ]
+   ]
+  },
+  {
+   "name": "j02",
+   "description": "Jump 2: from the platform at the north end of the room, jump south over the drop to the platform at the far end, then walk south along the corridor, drop down the ledge to the floor below and walk to the start of jump 3.",
+   "start_pos": [
+    186.0,
+    11604.0,
+    11596.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    -667,
+    7140,
+    10495
+   ],
+   "end_maxs": [
+    760,
+    7562,
+    10623
+   ],
+   "course": [
+    [
+     186.0,
+     11604.0,
+     11596.0
+    ],
+    [
+     368,
+     9270,
+     11505
+    ],
+    [
+     386,
+     8460,
+     11505
+    ],
+    [
+     386,
+     7500,
+     10524
+    ],
+    [
+     -38,
+     7387,
+     10527
+    ]
+   ]
+  },
+  {
+   "name": "j03",
+   "description": "Jump 3: from the ledge along the north wall of the wide room, jump west across the room by way of the platforms in it to the passage at its northwest corner, then walk north and west to the start of jump 4.",
+   "start_pos": [
+    -38.0,
+    7387.0,
+    10527.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    -3365.0,
+    8466.0,
+    10494.0
+   ],
+   "end_maxs": [
+    -3237.0,
+    8594.0,
+    10622.0
+   ],
+   "course": [
+    [
+     -38.0,
+     7387.0,
+     10527.0
+    ],
+    [
+     -2240,
+     7387,
+     10524
+    ],
+    [
+     -2947,
+     7877,
+     10524
+    ],
+    [
+     -2930,
+     8400,
+     10524
+    ],
+    [
+     -3301,
+     8530,
+     10526
+    ]
+   ]
+  },
+  {
+   "name": "j04",
+   "description": "Jump 4: from the platform at the east end of the long corridor, jump west down into the water pool in the middle of the corridor (water x -7296 to -5816, y 8011 to 8730, from the pool floor at z 9878 up to z 9945; the floors on either side of it send you back to the start). In the water the bot swims: holding jump keeps it at the surface, and it rocket jumps up out of the water to the ledge at the west end (floor z 10432). Then walk west through the short passage to the start of jump 5.",
+   "start_pos": [
+    -3301.0,
+    8530.0,
+    10526.0
+   ],
+   "start_ang": [
+    0.0,
+    180.0
+   ],
+   "end_mins": [
+    -10064.0,
+    8420.6,
+    10406.0
+   ],
+   "end_maxs": [
+    -9936.0,
+    8548.6,
+    10534.0
+   ],
+   "course": [
+    [
+     -3301.0,
+     8530.0,
+     10526.0
+    ],
+    [
+     -6500,
+     8370,
+     9878
+    ],
+    [
+     -9100,
+     8370,
+     10432
+    ],
+    [
+     -10000,
+     8420,
+     10432
+    ],
+    [
+     -10000,
+     8484.6,
+     10438
+    ]
+   ]
+  },
+  {
+   "name": "j05",
+   "description": "Jump 5: from the platform at the east end, jump west into the corner and then south along the long corridor to the platform at its south end, then walk the passage south and east to the start of jump 6.",
+   "start_pos": [
+    -10000.0,
+    8484.6,
+    10433.0
+   ],
+   "start_ang": [
+    0.0,
+    180.0
+   ],
+   "end_mins": [
+    -10894.0,
+    3725.5,
+    10148.0
+   ],
+   "end_maxs": [
+    -10766.0,
+    3853.5,
+    10276.0
+   ],
+   "course": [
+    [
+     -10000.0,
+     8484.6,
+     10433.0
+    ],
+    [
+     -10079.5,
+     8479.0,
+     10430.9
+    ],
+    [
+     -11550.0,
+     8376.0,
+     10300.0
+    ],
+    [
+     -11550.0,
+     4950.0,
+     10178.0
+    ],
+    [
+     -11546.0,
+     3790.0,
+     10178.0
+    ],
+    [
+     -10830.0,
+     3789.5,
+     10180.0
+    ]
+   ]
+  },
+  {
+   "name": "j06",
+   "description": "Jump 6, in two parts: from the platform at the top of the shaft, get down the shaft without touching its fail floors to the teleporter at the bottom, which sends you to a second start; from there jump east to the platform at the east end, then walk the corridor east and south to the start of jump 7.",
+   "start_pos": [
+    -10830.0,
+    3789.5,
+    10180.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -3367.0,
+    3012.0,
+    8883.0
+   ],
+   "end_maxs": [
+    -3239.0,
+    3140.0,
+    9011.0
+   ],
+   "course": [
+    [
+     -10830.0,
+     3789.5,
+     10180.0
+    ],
+    [
+     -10641,
+     3793.5,
+     8448
+    ],
+    [
+     -7801,
+     3794.5,
+     8396
+    ],
+    [
+     -4350,
+     3800,
+     8914
+    ],
+    [
+     -3150,
+     3800,
+     8914
+    ],
+    [
+     -3150,
+     3150,
+     8914
+    ],
+    [
+     -3303,
+     3076,
+     8915
+    ]
+   ]
+  },
+  {
+   "name": "j07",
+   "description": "Jump 7: from the platform at the north end, jump south down the long corridor to the platform at its south end, then walk the corridor south and west to the start of jump 8.",
+   "start_pos": [
+    -3303.0,
+    3076.0,
+    8915.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    -4185.0,
+    -2319.0,
+    8509.0
+   ],
+   "end_maxs": [
+    -4057.0,
+    -2191.0,
+    8637.0
+   ],
+   "course": [
+    [
+     -3303.0,
+     3076.0,
+     8915.0
+    ],
+    [
+     -3143,
+     -1500,
+     8540
+    ],
+    [
+     -3200,
+     -2420,
+     8540
+    ],
+    [
+     -4121,
+     -2420,
+     8541
+    ],
+    [
+     -4121,
+     -2255,
+     8541
+    ]
+   ]
+  },
+  {
+   "name": "j08",
+   "description": "Jump 8: from the platform at the east end, jump west down the long corridor to the room at its west end, go through the low tunnel west of that room to the foot of the tall shaft, climb the shaft to the ledge at its top (about 1230 units up) and walk east to the start of jump 9.",
+   "start_pos": [
+    -4121.0,
+    -2255.0,
+    8541.0
+   ],
+   "start_ang": [
+    0.0,
+    180.0
+   ],
+   "end_mins": [
+    -10282.0,
+    -1311.0,
+    9663.0
+   ],
+   "end_maxs": [
+    -10154.0,
+    -1183.0,
+    9791.0
+   ],
+   "course": [
+    [
+     -4121.0,
+     -2255.0,
+     8541.0
+    ],
+    [
+     -10300,
+     -2450,
+     8450
+    ],
+    [
+     -11104,
+     -2400,
+     8450
+    ],
+    [
+     -11250,
+     -1475,
+     8450
+    ],
+    [
+     -11250,
+     -1475,
+     9700
+    ],
+    [
+     -11250,
+     -1088,
+     9684
+    ],
+    [
+     -10218,
+     -1247,
+     9695
+    ]
+   ]
+  },
+  {
+   "name": "j09",
+   "description": "Jump 9: from the platform at the west end, jump east down the long corridor to the platform at its east end, then walk the corridor east and north to the start of jump 10.",
+   "start_pos": [
+    -10218.0,
+    -1247.0,
+    9685.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -4655.0,
+    509.0,
+    9253.0
+   ],
+   "end_maxs": [
+    -4527.0,
+    637.0,
+    9381.0
+   ],
+   "course": [
+    [
+     -10218.0,
+     -1247.0,
+     9685.0
+    ],
+    [
+     -10138.4,
+     -1244.3,
+     9687.9
+    ],
+    [
+     -5500.0,
+     -1088.0,
+     9274.0
+    ],
+    [
+     -4250.0,
+     -1088.0,
+     9274.0
+    ],
+    [
+     -4192.0,
+     300.0,
+     9274.0
+    ],
+    [
+     -4591.0,
+     573.0,
+     9285.0
+    ]
+   ]
+  },
+  {
+   "name": "j10",
+   "description": "Jump 10: from the platform at the east end, jump west down the long corridor to the platform at its west end, then walk on west: push triggers carry you along the corridor west and south to the start of jump 11.",
+   "start_pos": [
+    -4591.0,
+    573.0,
+    9275.0
+   ],
+   "start_ang": [
+    0.0,
+    180.0
+   ],
+   "end_mins": [
+    -10738.1,
+    -4797.0,
+    8869.0
+   ],
+   "end_maxs": [
+    -10610.1,
+    -4669.0,
+    8997.0
+   ],
+   "course": [
+    [
+     -4591.0,
+     573.0,
+     9275.0
+    ],
+    [
+     -4670.6,
+     569.9,
+     9278.0
+    ],
+    [
+     -9000.0,
+     400.0,
+     8895.0
+    ],
+    [
+     -11584.0,
+     384.0,
+     8895.0
+    ],
+    [
+     -11584.0,
+     -4256.0,
+     8895.0
+    ],
+    [
+     -10656.0,
+     -4300.0,
+     8895.0
+    ],
+    [
+     -10674.1,
+     -4733.0,
+     8901.0
+    ]
+   ]
+  },
+  {
+   "name": "j11",
+   "description": "Jump 11: from the ledge at the north end of the first room, jump south and then east through the rooms to the exit teleporter, a thin pad on the floor along the east wall at the far end (x -5816 to -5786, y -7204 to -6973, top z 9730).",
+   "start_pos": [
+    -10674.1,
+    -4733.0,
+    8896.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    8515,
+    -171,
+    4667
+   ],
+   "end_maxs": [
+    8643,
+    -43,
+    4795
+   ],
+   "course": [
+    [
+     -10674.1,
+     -4733.0,
+     8896.0
+    ],
+    [
+     -5801,
+     -7088.5,
+     9729
+    ]
+   ]
+  },
+  {
+   "name": "j12",
+   "description": "Jump 12: from its respawn point, jump east along the long room to its east end, then drop down the arm to the south through one hole in each of three teleport floors (south-west, then south-east, then north-east corner) to the exit teleporter, a thin pad on the floor along the west wall in the south-west corner at the bottom (x 11826 to 11866, y -1860 to -1576, top z 2129).",
+   "start_pos": [
+    8579.0,
+    -107.0,
+    4699.0
+   ],
+   "start_ang": [
+    0.0,
+    359.5
+   ],
+   "end_mins": [
+    -1416,
+    2845,
+    4015
+   ],
+   "end_maxs": [
+    -1288,
+    2973,
+    4143
+   ],
+   "course": [
+    [
+     8579.0,
+     -107.0,
+     4699.0
+    ],
+    [
+     8487.0,
+     -235.1,
+     4794.9
+    ],
+    [
+     8655.1,
+     -315.0,
+     5084.4
+    ],
+    [
+     10108.3,
+     -312.4,
+     5507.4
+    ],
+    [
+     10988.3,
+     -296.5,
+     5377.2
+    ],
+    [
+     11452.6,
+     -159.2,
+     4981.0
+    ],
+    [
+     11662.5,
+     112.1,
+     4981.0
+    ],
+    [
+     12522.5,
+     -413.4,
+     5742.7
+    ],
+    [
+     12485.3,
+     -1175.3,
+     4744.4
+    ],
+    [
+     12506.3,
+     -1163.5,
+     2127.2
+    ],
+    [
+     11890.2,
+     -1676.8,
+     2126.0
+    ]
+   ]
+  },
+  {
+   "name": "j13",
+   "description": "Jump 13: from its respawn point, jump east about 4700 units at the same height to the exit teleporter at the far end.",
+   "start_pos": [
+    -1352.0,
+    2909.0,
+    4047.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -3393,
+    -3408,
+    -3779
+   ],
+   "end_maxs": [
+    -3265,
+    -3280,
+    -3651
+   ],
+   "course": [
+    [
+     -1352.0,
+     2909.0,
+     4047.0
+    ],
+    [
+     3384,
+     3143,
+     4057
+    ]
+   ]
+  },
+  {
+   "name": "j14",
+   "description": "Jump 14: from its respawn point, jump east about 4300 units to the exit teleporter at the far end.",
+   "start_pos": [
+    -3329.0,
+    -3344.0,
+    -3747.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -787,
+    944,
+    45
+   ],
+   "end_maxs": [
+    -659,
+    1072,
+    173
+   ],
+   "course": [
+    [
+     -3329.0,
+     -3344.0,
+     -3747.0
+    ],
+    [
+     962,
+     -3210,
+     -3735
+    ]
+   ]
+  },
+  {
+   "name": "j15",
+   "description": "Jump 15: from its respawn point, jump east about 8100 units to the exit teleporter at the far end.",
+   "start_pos": [
+    -723.0,
+    1007.5,
+    67.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -6585,
+    -5544,
+    -4829
+   ],
+   "end_maxs": [
+    -6457,
+    -5416,
+    -4701
+   ],
+   "course": [
+    [
+     -723.0,
+     1007.5,
+     67.0
+    ],
+    [
+     7380,
+     1165,
+     -21
+    ]
+   ]
+  },
+  {
+   "name": "j16",
+   "description": "Jump 16: from its respawn point, jump east about 8700 units and climb about 1900 units to the exit teleporter at the far end.",
+   "start_pos": [
+    -6521.0,
+    -5480.5,
+    -4797.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    1085,
+    -3496,
+    78
+   ],
+   "end_maxs": [
+    1213,
+    -3368,
+    206
+   ],
+   "course": [
+    [
+     -6521.0,
+     -5480.5,
+     -4797.0
+    ],
+    [
+     2184,
+     -5411,
+     -2907
+    ]
+   ]
+  },
+  {
+   "name": "j17",
+   "description": "Jump 17: from its respawn point, jump east about 7000 units to the exit teleporter at the far end.",
+   "start_pos": [
+    1149.0,
+    -3431.5,
+    109.81
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -5133,
+    -8209,
+    1305
+   ],
+   "end_maxs": [
+    -5005,
+    -8081,
+    1433
+   ],
+   "course": [
+    [
+     1149.0,
+     -3431.5,
+     109.81
+    ],
+    [
+     8170,
+     -3339,
+     -10
+    ]
+   ]
+  },
+  {
+   "name": "j18",
+   "description": "Jump 18: from its respawn point, jump east about 6200 units and down about 1500 units to the exit teleporter at the far end.",
+   "start_pos": [
+    -5069.0,
+    -8145.0,
+    1336.8
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    2876,
+    -9405,
+    -3158
+   ],
+   "end_maxs": [
+    3004,
+    -9277,
+    -3030
+   ],
+   "course": [
+    [
+     -5069.0,
+     -8145.0,
+     1336.8
+    ],
+    [
+     1176,
+     -7987,
+     -132
+    ]
+   ]
+  },
+  {
+   "name": "j19",
+   "description": "Jump 19: from its respawn point, jump east along the upper corridor through two doors into the big room at its east end, then drop into the lower corridor that leads back west from that room's north side and go west through two more doors to the exit teleporter at the corridor's west end.",
+   "start_pos": [
+    2940.0,
+    -9341.0,
+    -3126.0
+   ],
+   "start_ang": [
+    0.0,
+    0.0
+   ],
+   "end_mins": [
+    -8490,
+    -8686,
+    4553
+   ],
+   "end_maxs": [
+    -8362,
+    -8558,
+    4681
+   ],
+   "course": [
+    [
+     2940.0,
+     -9341.0,
+     -3126.0
+    ],
+    [
+     5860,
+     -9300,
+     -3126
+    ],
+    [
+     7577,
+     -9300,
+     -3300
+    ],
+    [
+     9870,
+     -9300,
+     -3600
+    ],
+    [
+     9870,
+     -7900,
+     -4300
+    ],
+    [
+     8640,
+     -7890,
+     -4600
+    ],
+    [
+     7135,
+     -7893,
+     -4564
+    ]
+   ]
+  },
+  {
+   "name": "j20",
+   "description": "Jump 20: from its respawn point, cross the room to one of its two exit teleporters, one at each end (west and east); either one counts.",
+   "start_pos": [
+    -8426.0,
+    -8622.5,
+    4575.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    -5943,
+    9035,
+    -6937
+   ],
+   "end_maxs": [
+    -5815,
+    9163,
+    -6809
+   ],
+   "course": [
+    [
+     -8426.0,
+     -8622.5,
+     4575.0
+    ],
+    [
+     -8501.6,
+     -8644.9,
+     4571.6
+    ],
+    [
+     -10954.0,
+     -9370.0,
+     4137.0
+    ]
+   ],
+   "course_alternatives": [
+    {
+     "course": [
+      [
+       -8426.0,
+       -8622.5,
+       4575.0
+      ],
+      [
+       -6776.9,
+       -8628.2,
+       4574.0
+      ],
+      [
+       -5904.2,
+       -8887.2,
+       4708.0
+      ],
+      [
+       -4288.3,
+       -9350.9,
+       4136.0
+      ]
+     ],
+     "reach": 400
+    }
+   ]
+  },
+  {
+   "name": "j21",
+   "description": "Jump 21, the last: from its respawn point, jump south about 7600 units to the exit teleporter at its far end, which sends you to the control point room. The walk onto the control point is not part of the jump.",
+   "start_pos": [
+    -5871.9,
+    8906.0,
+    -6920.0
+   ],
+   "start_ang": [
+    0.0,
+    270.0
+   ],
+   "end_mins": [
+    -1639,
+    4980,
+    228
+   ],
+   "end_maxs": [
+    -1511,
+    5108,
+    356
+   ],
+   "course": [
+    [
+     -5871.9,
+     8906.0,
+     -6920.0
+    ],
+    [
+     -5709.9,
+     9017.8,
+     -6897.8
+    ],
+    [
+     -4589.1,
+     8656.1,
+     -6932.3
+    ],
+    [
+     -3465.2,
+     7377.6,
+     -6993.8
+    ],
+    [
+     -2754.5,
+     5718.9,
+     -6914.3
+    ],
+    [
+     -2461.8,
+     3333.5,
+     -6932.1
+    ],
+    [
+     4511.7,
+     3127.0,
+     -6916.2
+    ],
+    [
+     4798.2,
+     2464.6,
+     -6989.0
+    ],
+    [
+     4870.0,
+     1121.0,
+     -6922.5
+    ],
+    [
+     4207.7,
+     887.1,
+     -6978.4
+    ],
+    [
+     -2509.3,
+     812.9,
+     -6992.6
+    ],
+    [
+     -4900.1,
+     944.6,
+     -6805.7
+    ],
+    [
+     -5814.0,
+     1183.6,
+     -6921.0
+    ]
+   ]
+  }
+ ]
+}

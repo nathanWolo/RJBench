@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Host interface for RJBench on Linux or WSL2."""
+import argparse
+import json
+import os
+import re
+from pathlib import Path
+import subprocess
+import tempfile
+
+ROOT = Path(__file__).resolve().parent
+os.chdir(ROOT)
+image = os.environ.setdefault("IMAGE", "rjbench-public:v1.0")
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--version", action="version", version="RJBench v1.0")
+commands = parser.add_subparsers(dest="cmd", required=True)
+for name in ["selftest", "diagnose", "example"]:
+    commands.add_parser(name)
+run = commands.add_parser("run")
+run.add_argument("--agent", choices=["codex","claude","agy"], required=True)
+run.add_argument("--auth", choices=["subscription", "api"],
+                 help="Default: subscription for Codex and agy, api for Claude. agy only supports subscription.")
+run.add_argument("--model", required=True)
+run.add_argument("--effort")
+run.add_argument("--time-limit", default="2h")
+run.add_argument("--out", required=True, type=Path)
+track = run.add_mutually_exclusive_group()
+track.add_argument("--suite", default="completion")
+track.add_argument("--map", help="task stem without _full, e.g. jump_beef")
+for cmd in ["verify", "render"]:
+    op = commands.add_parser(cmd)
+    op.add_argument("trial", type=Path)
+    if cmd == "render":
+        op.add_argument("--jump", help="task stem, e.g. jump_beef__j01_02")
+        op.add_argument("--out", type=Path, required=True)
+args = parser.parse_args()
+docker = ["docker", "run", "--rm", "--pull=never", "--network", "none"]
+
+def execute(*argv):
+    os.execvp(argv[0], list(map(str,argv)))
+
+if args.cmd == "run":
+    os.environ.update(AGENT=args.agent, MODEL=args.model)
+    os.environ.setdefault("CPUSET","0-2")
+    if args.auth:
+        os.environ["RJB_AUTH"] = args.auth
+    if args.effort:
+        os.environ["EFFORT"] = args.effort
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", args.map or args.suite):
+        parser.error("Use a map or suite name without a path")
+    task = f"tasks/{args.map}_full.json" if args.map else f"suites/{args.suite}.json"
+    if not Path(task).is_file():
+        parser.error(f"Unknown task {task}")
+    execute("bash","runner/run_trial.sh","trial" if args.map else "suite",task,args.time_limit,args.out)
+if args.cmd == "selftest":
+    execute(*docker,image,"selftest")
+if args.cmd == "diagnose":
+    execute("bash","runner/diagnose_hardware.sh")
+if args.cmd == "example":
+    execute(*docker,"-v",f"{ROOT}/examples:/examples:ro",image,"python","/examples/custom_agent.py")
+
+trial = args.trial.resolve()
+meta = json.loads((trial/"agent.json").read_text())
+image = meta["image_id"]
+if not re.fullmatch(r"sha256:[0-9a-f]{64}", image):
+    parser.error("Expected a Docker image ID")
+toolkit = trial/"results/toolkit"
+suite = trial/"suite"
+if args.cmd == "verify":
+    execute("python3","-I","runner/verify.py",trial)
+task = trial/"task.json"
+if suite.is_dir():
+    valid = {j["task"] for m in json.loads((suite/"suite.json").read_text())["maps"] for j in m["jumps"]}
+    if not args.jump or args.jump+".json" not in valid:
+        parser.error("Specify --jump with a task stem from the trial's suite directory")
+    task = suite/(args.jump+".json")
+spec = json.loads(task.read_text())
+folder = toolkit/(spec["name"]+"__"+spec["run"])
+best = folder/"best_official.txt"
+if not best.is_file():
+    parser.error("No official inputs for this task")
+docker += ["-v",f"{task}:/task.json:ro","-v",f"{best}:/inputs.txt:ro"]
+if args.out.exists():
+    parser.error("Output already exists")
+args.out.parent.mkdir(exist_ok=True,parents=True)
+with tempfile.NamedTemporaryFile(dir=args.out.parent) as out:
+    subprocess.run([*docker,image,"bash","-ec",
+        "python harness/video.py --task /task.json --inputs /inputs.txt --out /tmp/out.mp4 >&2 && cat /tmp/out.mp4"],
+        stdout=out,check=True)
+    os.link(out.name, args.out)

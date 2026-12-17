@@ -1,0 +1,31 @@
+{
+  "name": "jump_beef_beginner",
+  "description": "jump_beef, beginner course: from the first respawn point (jump0.5) through jumps 1 to 6 to the frog teleporter that ends the course.",
+  "map": "jump_beef",
+  "bsp": "downloads/jump_beef/jump_beef.bsp",
+  "map_sha256": "B2E22010B56AA03387C76396A55F2FB83CDEB72A9562ED16CFB656A747E58959",
+  "team": "blue",
+  "class": "soldier",
+  "start_pos": [2960, 2985.41, -3112],
+  "start_ang": [0, 180],
+  "settle": 133,
+  "finish_mins": [-5880, 2656, -1231],
+  "finish_maxs": [-5488, 3056, -900],
+  "notes": [
+    "start_pos is the map's info_teleport_destination 'jump0.5'.",
+    "The course's respawn points, in order, are jump0.5, jump1, jump2 (or jump2b), jump4, jump5, jump6.",
+    "The course ends at a trigger_teleport to 'telestart' with bounds (-5784, 2752, -1135) to (-5584, 2960, -1044).",
+    "The finish volume is that trigger grown by 96 units, because touching the trigger itself teleports the player away within the same tick.",
+    "A run's time is the number of inputs applied before the bot's origin is first inside the finish volume.",
+    "course is the line used to measure progress for runs that do not finish: the start, the respawn points jump1, jump2, jump4, jump5, jump6, then the centre of the end trigger."
+  ],
+  "course": [
+    [2960, 2985.41, -3112],
+    [1584, 3024, -2816],
+    [-1064, 3376, -2112],
+    [-5744, 2608, -2011.17],
+    [-5432, 1840, -2064],
+    [-5736, 2000, -1112],
+    [-5684, 2856, -1090]
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "name": "jump_serenity_full",
+  "description": "jump_serenity_rc3, the whole map: from the speedrun start through checkpoints 1 to 13 to the speedrun finish in the end room.",
+  "map": "jump_serenity_rc3",
+  "bsp": "downloads/jump_serenity_rc3/jump_serenity_rc3.bsp",
+  "map_sha256": "FF8FE9D2B68F0A6B9AC6B747CF433C5A922F16300F68B6AE659E4A8DE09E10D6",
+  "team": "blue",
+  "class": "soldier",
+  "start_pos": [
+    336.0,
+    -6352.0,
+    -48.0
+  ],
+  "start_ang": [
+    0,
+    90
+  ],
+  "settle": 133,
+  "session_gap": 600,
+  "notes": [
+    "The run starts at the map's speedrun start, the destination of the teleporter in the blue spawn room that starts the map's own timer, at the near end of the water, facing north (yaw 90).",
+    "The map's checkpoints are the destinations of its fail teleports, numbered 1 to 13; jump 6 has two starts, checkpoints 6 and 62, and a middle checkpoint 63. There is one stage from the start to checkpoint 1 and one per jump after it.",
+    "The stages must be completed in the order listed. A stage is complete on the first tick the bot's origin is inside its end zone: a box around the next checkpoint that spans the platform or passage it stands in, from wall to wall and from floor to ceiling. The last stage's end zone is the map's speedrun finish trigger around the control point in the end room.",
+    "A run's time is the number of inputs applied before the bot's origin is first inside the last stage's end zone, with every earlier stage complete.",
+    "A stage's course line runs from its start through its section of the map to its end zone. It is approximate: it measures progress for runs that do not finish and is not a route.",
+    "Falling into a jump's fail volume teleports the bot back to that jump's checkpoint. Some fail volumes are thin planes on top of planks and posts. The map also has a launch pad, push volumes, water, and func_nogrenades volumes over some pits. The trigger_teleport volumes on three ramps (targets ramp, ramp2 and ramp4) are filtered to soldiers and leave the bot where it is.",
+    "A resupply volume covers the whole map. It refills ammo at intervals, not on every tick.",
+    "The toolkit's geometry (traces and images) leaves out the map's 684 displacement surfaces, which include terrain, rock walls and the floors of some rooms and pits. The game server collides with them."
+  ],
+  "stages": [
+    {
+      "name": "approach",
+      "description": "From the start, across the water to the platform of checkpoint 1.",
+      "course": [
+        [
+          336.0,
+          -6352.0,
+          -48.0
+        ],
+        [
+          0.0,
+          -3900.0,
+          40.0
+        ],
+        [
+          0.0,
+          -3392.0,
+          34.81
+        ]
+      ],
+      "end_mins": [
+        -512.0,
+        -3744.0,
+        16.0
+      ],
+      "end_maxs": [
+        512.0,
+        -3232.0,
+        768.0
+      ]
+    },
+    {
+      "name": "jump1",
+      "description": "Checkpoint 1 to checkpoint 2: across the pit, then along the corridor to the block of checkpoint 2.",
+      "course": [
+        [
+          0.0,
+          -3392.0,
+          34.81
+        ],
+        [
+          0.0,
+          -2860.0,
+          120.0
+        ],
+        [
+          0.0,
+          -1800.0,
+          60.0
+        ],
+        [
+          0.0,
+          -700.0,
+          620.0
+        ],
+        [
+          0.0,
+          192.0,
+          577.5
+        ]
+      ],
+      "end_mins": [
+        -512.0,
+        -672.0,
+        560.0
+      ],
+      "end_maxs": [
+        512.0,
+        384.0,
+        1780.0
+      ]
+    },
+    {
+      "name": "jump2",
+      "description": "Checkpoint 2 to the platform of checkpoint 3.",
+      "course": [
+        [
+          0.0,
+          192.0,
+          577.5
+        ],
+        [
+          0.0,
+          2100.0,
+          720.0
+        ],
+        [
+          0.0,
+          4448.0,
+          650.0
+        ],
+        [
+          0.0,
+          4448.0,
+          1792.0
+        ],
+        [
+          0.0,
+          4992.0,
+          2176.0
+        ],
+        [
+          0.0,
+          5888.0,
+          1856.0
+        ],
+        [
+          400.0,
+          6304.0,
+          1070.0
+        ]
+      ],
+      "end_mins": [
+        -512.0,
+        5792.0,
+        976.0
+      ],
+      "end_maxs": [
+        512.0,
+        6496.0,
+        2368.0
+      ]
+    },
+    {
+      "name": "jump3",
+      "description": "Checkpoint 3 to checkpoint 4: across the pit to the platform of checkpoint 4.",
+      "course": [
+        [
+          400.0,
+          6304.0,
+          1070.0
+        ],
+        [
+          0.0,
+          7700.0,
+          1250.0
+        ],
+        [
+          352.0,
+          9488.0,
+          995.14
+        ]
+      ],
+      "end_mins": [
+        -512.0,
+        8960.0,
+        976.0
+      ],
+      "end_maxs": [
+        512.0,
+        9696.0,
+        2368.0
+      ]
+    },
+    {
+      "name": "jump4",
+      "description": "Checkpoint 4 to checkpoint 5: by way of the room north of the platform to the platform of checkpoint 5, on the other side of the wall.",
+      "course": [
+        [
+          352.0,
+          9488.0,
+          995.14
+        ],
+        [
+          300.0,
+          10000.0,
+          1150.0
+        ],
+        [
+          528.0,
+          10300.0,
+          1300.0
+        ],
+        [
+          800.0,
+          10000.0,
+          1150.0
+        ],
+        [
+          784.0,
+          9120.0,
+          993.08
+        ]
+      ],
+      "end_mins": [
+        544.0,
+        8960.0,
+        976.0
+      ],
+      "end_maxs": [
+        1600.0,
+        9696.0,
+        2368.0
+      ]
+    },
+    {
+      "name": "jump5",
+      "description": "Checkpoint 5 to checkpoints 6 and 62: across the pit, then along the corridor and up the ramp to the block that holds both.",
+      "course": [
+        [
+          784.0,
+          9120.0,
+          993.08
+        ],
+        [
+          1072.0,
+          7200.0,
+          1350.0
+        ],
+        [
+          1072.0,
+          5200.0,
+          1040.0
+        ],
+        [
+          1700.0,
+          4544.0,
+          1040.0
+        ],
+        [
+          3000.0,
+          4544.0,
+          1040.0
+        ],
+        [
+          4352.0,
+          4544.0,
+          1800.0
+        ],
+        [
+          4608.0,
+          4544.0,
+          1762.0
+        ]
+      ],
+      "end_mins": [
+        4352.0,
+        3872.0,
+        1744.0
+      ],
+      "end_maxs": [
+        4864.0,
+        5216.0,
+        3600.0
+      ]
+    },
+    {
+      "name": "jump6",
+      "description": "Checkpoints 6 and 62 to checkpoint 7: across the room, which has checkpoint 63 on an island in its middle, to the bend where the corridor of checkpoint 7 begins.",
+      "course": [
+        [
+          4608.0,
+          4544.0,
+          1762.0
+        ],
+        [
+          5000.0,
+          4544.0,
+          1800.0
+        ],
+        [
+          5900.0,
+          4544.0,
+          1700.0
+        ],
+        [
+          6320.0,
+          4544.0,
+          1570.2
+        ],
+        [
+          7650.0,
+          4544.0,
+          2280.0
+        ],
+        [
+          8550.0,
+          4544.0,
+          2280.0
+        ],
+        [
+          9060.0,
+          5000.0,
+          2280.0
+        ],
+        [
+          9060.0,
+          6256.0,
+          2280.0
+        ]
+      ],
+      "end_mins": [
+        8448.0,
+        6176.0,
+        1744.0
+      ],
+      "end_maxs": [
+        9728.0,
+        6400.0,
+        3616.0
+      ]
+    },
+    {
+      "name": "jump7",
+      "description": "Checkpoint 7 to the platform of checkpoint 8, west of the room of checkpoint 7.",
+      "course": [
+        [
+          9060.0,
+          6256.0,
+          2280.0
+        ],
+        [
+          9376.0,
+          8000.0,
+          1900.0
+        ],
+        [
+          9100.0,
+          10200.0,
+          1900.0
+        ],
+        [
+          9000.0,
+          11000.0,
+          1900.0
+        ],
+        [
+          9200.0,
+          11450.0,
+          2060.0
+        ],
+        [
+          9200.0,
+          11900.0,
+          2060.0
+        ],
+        [
+          8400.0,
+          11900.0,
+          2060.0
+        ],
+        [
+          7700.0,
+          11680.0,
+          1900.0
+        ],
+        [
+          7000.0,
+          11680.0,
+          1950.0
+        ],
+        [
+          5900.0,
+          11680.0,
+          2290.0
+        ],
+        [
+          5680.0,
+          11680.0,
+          2211.12
+        ]
+      ],
+      "end_mins": [
+        5536.0,
+        11232.0,
+        2192.0
+      ],
+      "end_maxs": [
+        5920.0,
+        12128.0,
+        3552.0
+      ]
+    },
+    {
+      "name": "jump8",
+      "description": "Checkpoint 8 to checkpoint 9: across the gap to the tunnel, then down it to the room and the block of checkpoint 9.",
+      "course": [
+        [
+          5680.0,
+          11680.0,
+          2211.12
+        ],
+        [
+          5500.0,
+          11680.0,
+          2260.0
+        ],
+        [
+          5000.0,
+          11680.0,
+          2150.0
+        ],
+        [
+          4100.0,
+          11680.0,
+          2300.0
+        ],
+        [
+          1300.0,
+          11680.0,
+          -1500.0
+        ],
+        [
+          -1600.0,
+          11680.0,
+          -1700.0
+        ],
+        [
+          -2300.0,
+          11680.0,
+          -1250.0
+        ],
+        [
+          -2700.0,
+          11700.0,
+          -1100.0
+        ],
+        [
+          -2784.0,
+          11776.0,
+          -1150.65
+        ]
+      ],
+      "end_mins": [
+        -2976.0,
+        11232.0,
+        -1168.0
+      ],
+      "end_maxs": [
+        -2624.0,
+        12128.0,
+        1104.0
+      ]
+    },
+    {
+      "name": "jump9",
+      "description": "Checkpoint 9 to checkpoint 10: across the long pit and up to the block of checkpoint 10.",
+      "course": [
+        [
+          -2784.0,
+          11776.0,
+          -1150.65
+        ],
+        [
+          -4500.0,
+          11680.0,
+          -700.0
+        ],
+        [
+          -6400.0,
+          11680.0,
+          100.0
+        ],
+        [
+          -7168.0,
+          12032.0,
+          50.2
+        ]
+      ],
+      "end_mins": [
+        -7360.0,
+        11232.0,
+        -240.0
+      ],
+      "end_maxs": [
+        -6176.0,
+        12128.0,
+        1104.0
+      ]
+    },
+    {
+      "name": "jump10",
+      "description": "Checkpoint 10 to checkpoint 11: across the pit to the corner, then along the corridor to checkpoint 11.",
+      "course": [
+        [
+          -7168.0,
+          12032.0,
+          50.2
+        ],
+        [
+          -9700.0,
+          11680.0,
+          250.0
+        ],
+        [
+          -11600.0,
+          11680.0,
+          200.0
+        ],
+        [
+          -12300.0,
+          11500.0,
+          150.0
+        ],
+        [
+          -12900.0,
+          11000.0,
+          150.0
+        ],
+        [
+          -13296.0,
+          10048.0,
+          97.13
+        ]
+      ],
+      "end_mins": [
+        -13440.0,
+        9888.0,
+        80.0
+      ],
+      "end_maxs": [
+        -12544.0,
+        10240.0,
+        992.0
+      ]
+    },
+    {
+      "name": "jump11",
+      "description": "Checkpoint 11 to checkpoint 12: through the rooms to the south, to the top of the tower of checkpoint 12.",
+      "course": [
+        [
+          -13296.0,
+          10048.0,
+          97.13
+        ],
+        [
+          -12992.0,
+          9000.0,
+          300.0
+        ],
+        [
+          -12992.0,
+          7400.0,
+          400.0
+        ],
+        [
+          -12992.0,
+          6900.0,
+          350.0
+        ],
+        [
+          -12992.0,
+          6080.0,
+          700.0
+        ],
+        [
+          -12992.0,
+          4300.0,
+          2400.0
+        ],
+        [
+          -12992.0,
+          2800.0,
+          3050.0
+        ],
+        [
+          -12992.0,
+          2300.0,
+          2950.0
+        ],
+        [
+          -13360.0,
+          2064.0,
+          2882.38
+        ]
+      ],
+      "end_mins": [
+        -13440.0,
+        1952.0,
+        2864.0
+      ],
+      "end_maxs": [
+        -12544.0,
+        2592.0,
+        3520.0
+      ]
+    },
+    {
+      "name": "jump12",
+      "description": "Checkpoint 12 to checkpoint 13: across the pit to the platform beyond it, then along the corridor to checkpoint 13.",
+      "course": [
+        [
+          -13360.0,
+          2064.0,
+          2882.38
+        ],
+        [
+          -12992.0,
+          1100.0,
+          3050.0
+        ],
+        [
+          -12992.0,
+          -200.0,
+          2950.0
+        ],
+        [
+          -12200.0,
+          -450.0,
+          2930.0
+        ],
+        [
+          -10896.0,
+          -640.0,
+          2880.94
+        ]
+      ],
+      "end_mins": [
+        -11008.0,
+        -704.0,
+        2816.0
+      ],
+      "end_maxs": [
+        -10752.0,
+        -32.0,
+        3520.0
+      ]
+    },
+    {
+      "name": "jump13",
+      "description": "Checkpoint 13 to the end: through the corridor and the rooms beyond, then up the passage to the end room and the finish around its control point.",
+      "course": [
+        [
+          -10896.0,
+          -640.0,
+          2880.94
+        ],
+        [
+          -9900.0,
+          -640.0,
+          3100.0
+        ],
+        [
+          -8448.0,
+          0.0,
+          3000.0
+        ],
+        [
+          -8448.0,
+          4300.0,
+          3250.0
+        ],
+        [
+          -8448.0,
+          6600.0,
+          3450.0
+        ],
+        [
+          -8000.0,
+          8800.0,
+          3300.0
+        ],
+        [
+          -5000.0,
+          8800.0,
+          3200.0
+        ],
+        [
+          -2200.0,
+          8800.0,
+          3200.0
+        ],
+        [
+          -1900.0,
+          8800.0,
+          3550.0
+        ],
+        [
+          -300.0,
+          8800.0,
+          4200.0
+        ],
+        [
+          1200.0,
+          8896.0,
+          3900.0
+        ],
+        [
+          2352.0,
+          8896.0,
+          3850.0
+        ]
+      ],
+      "end_mins": [
+        2080.0,
+        8624.0,
+        3792.0
+      ],
+      "end_maxs": [
+        2624.0,
+        9168.0,
+        4848.0
+      ]
+    }
+  ]
+}

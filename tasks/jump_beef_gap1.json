@@ -1,0 +1,20 @@
+{
+  "name": "jump_beef_gap1",
+  "description": "jump_beef, first gap: from the jump 1 respawn point across the 608-unit gap onto the next platform.",
+  "map": "jump_beef",
+  "bsp": "downloads/jump_beef/jump_beef.bsp",
+  "map_sha256": "B2E22010B56AA03387C76396A55F2FB83CDEB72A9562ED16CFB656A747E58959",
+  "team": "blue",
+  "class": "soldier",
+  "start_pos": [1584, 3024, -2816],
+  "start_ang": [0, 180],
+  "settle": 133,
+  "finish_mins": [-600, 2304, -2840],
+  "finish_maxs": [720, 3792, -2640],
+  "notes": [
+    "start_pos is the map's info_teleport_destination 'jump1'.",
+    "The far platform's edge is at x=752 and its floor at z=-2832 (measured by simulation).",
+    "The finish volume is the first 200 units above that floor, starting 32 units in from the edge.",
+    "A run's time is the number of inputs applied before the bot's origin is first inside the finish volume."
+  ]
+}

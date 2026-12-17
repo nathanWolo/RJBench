@@ -1,0 +1,2 @@
+# Keep LF line endings everywhere so input files and sources are byte-identical across machines.
+* text=auto eol=lf

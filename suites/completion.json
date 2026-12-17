@@ -1,0 +1,13 @@
+{
+ "name": "completion",
+ "description": "The RJBench completion track: every jump of jump_beef, jump_jurf_a2, jump_4starters_rc1, jump_apex_b1, jump_armature_final_zip and jump_rickoconnell, all open from the start, one point per jump.",
+ "scoring": "completion",
+ "jump_files": [
+  "tasks/jumps/jump_beef.json",
+  "tasks/jumps/jump_jurf_a2.json",
+  "tasks/jumps/jump_4starters_rc1.json",
+  "tasks/jumps/jump_apex_b1.json",
+  "tasks/jumps/jump_armature_final_zip.json",
+  "tasks/jumps/jump_rickoconnell.json"
+ ]
+}
